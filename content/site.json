@@ -1,34 +1,98 @@
 {
   "index": {
-    "title": "Web Builds, Automation & AI Agents | Aremu Consulting",
-    "description": "A solo builder in Manchester creating custom websites, apps, workflow and CRM automation, and AI agents. Written scope, milestones and documented handover.",
+    "title": "Website, Bookings & Admin for Small Businesses | Aremu Consulting",
+    "description": "A website that runs your business, not just advertises it. Online booking, ordering, and admin for small businesses. Manchester-based. No setup fee, first month free.",
     "og": {
-      "title": "Web Builds, Automation & AI Agents | Aremu Consulting",
-      "description": "A solo builder in Manchester creating custom websites, apps, workflow and CRM automation, and AI agents. Written scope, milestones and documented handover."
+      "title": "Website, Bookings & Admin for Small Businesses | Aremu Consulting",
+      "description": "A website that runs your business, not just advertises it. Online booking, ordering, and admin for small businesses. Manchester-based. No setup fee, first month free."
     }
   },
-  "services": {
-    "title": "Web, CRM Automation & AI Agent Services | Aremu Consulting",
-    "description": "Explore custom website and app builds, workflow and CRM automation, and AI agent development. Compare fixed-price tiers and scope with Aremu Consulting.",
+  "how-it-works": {
+    "title": "How the Website Subscription Works | Aremu Consulting",
+    "description": "Start with a hosted website, add what your business needs: bookings, ordering, admin, automations. Month-to-month, no minimum term, first month free.",
     "og": {
-      "title": "Web, CRM Automation & AI Agent Services | Aremu Consulting",
-      "description": "Explore custom website and app builds, workflow and CRM automation, and AI agent development. Compare fixed-price tiers and scope with Aremu Consulting."
+      "title": "How the Website Subscription Works | Aremu Consulting",
+      "description": "Start with a hosted website, add what your business needs: bookings, ordering, admin, automations. Month-to-month, no minimum term, first month free."
+    }
+  },
+  "niches": {
+    "title": "Website Subscriptions for Your Type of Business | Aremu Consulting",
+    "description": "The same subscription platform, applied to how your industry works. Meal prep, cafés, salons, trades, tutors, and small retailers. Manchester, UK.",
+    "og": {
+      "title": "Website Subscriptions for Your Type of Business | Aremu Consulting",
+      "description": "The same subscription platform, applied to how your industry works. Meal prep, cafés, salons, trades, tutors, and small retailers. Manchester, UK."
+    }
+  },
+  "bespoke": {
+    "title": "Full-Scale App Development | Aremu Consulting",
+    "description": "Custom web applications, automation systems, and AI agents for complex operations. Fixed-scope, documented, handed over. Manchester, UK.",
+    "og": {
+      "title": "Full-Scale App Development | Aremu Consulting",
+      "description": "Custom web applications, automation systems, and AI agents for complex operations. Fixed-scope, documented, handed over. Manchester, UK."
+    }
+  },
+  "niche-meal-prep": {
+    "title": "Website & App for Meal-Prep Businesses | Aremu Consulting",
+    "description": "Online ordering, recipe management, printable shopping lists and labels — built for meal-prep businesses. Runs on a monthly subscription. Manchester, UK.",
+    "og": {
+      "title": "Website & App for Meal-Prep Businesses | Aremu Consulting",
+      "description": "Online ordering, recipe management, printable shopping lists and labels — built for meal-prep businesses. Runs on a monthly subscription. Manchester, UK."
+    }
+  },
+  "niche-cafe-food": {
+    "title": "Website for Cafés and Food Businesses | Aremu Consulting",
+    "description": "Pre-orders, table booking, daily specials, and local SEO for cafés and food businesses. Monthly subscription, no setup fee, first month free. Manchester, UK.",
+    "og": {
+      "title": "Website for Cafés and Food Businesses | Aremu Consulting",
+      "description": "Pre-orders, table booking, daily specials, and local SEO for cafés and food businesses. Monthly subscription, no setup fee, first month free. Manchester, UK."
+    }
+  },
+  "niche-salon-beauty": {
+    "title": "Website & Booking System for Salons and Beauty Businesses | Aremu Consulting",
+    "description": "Online appointment booking, automated reminders, and a site that looks as good as your work. Monthly subscription for salons and beauty businesses. Manchester, UK.",
+    "og": {
+      "title": "Website & Booking System for Salons | Aremu Consulting",
+      "description": "Online appointment booking, automated reminders, and a site that looks as good as your work. Monthly subscription for salons and beauty businesses. Manchester, UK."
+    }
+  },
+  "niche-trades-services": {
+    "title": "Website for Trades and Services Businesses | Aremu Consulting",
+    "description": "Local SEO, online quote requests, job booking, and accreditations for trades businesses. Monthly subscription, no setup fee, first month free. Manchester, UK.",
+    "og": {
+      "title": "Website for Trades and Services Businesses | Aremu Consulting",
+      "description": "Local SEO, online quote requests, job booking, and accreditations for trades businesses. Monthly subscription, no setup fee, first month free. Manchester, UK."
+    }
+  },
+  "niche-tutors-coaches": {
+    "title": "Website & Booking for Tutors and Coaches | Aremu Consulting",
+    "description": "Session and class booking, course pages, and a site that sells your expertise 24/7. Monthly subscription for tutors and coaches. Manchester, UK.",
+    "og": {
+      "title": "Website & Booking for Tutors and Coaches | Aremu Consulting",
+      "description": "Session and class booking, course pages, and a site that sells your expertise 24/7. Monthly subscription for tutors and coaches. Manchester, UK."
+    }
+  },
+  "niche-small-retailers": {
+    "title": "Online Shop for Small Retailers | Aremu Consulting",
+    "description": "Product listings, Stripe checkout, order and stock management for small retailers. Monthly subscription, no sales commission. Manchester, UK.",
+    "og": {
+      "title": "Online Shop for Small Retailers | Aremu Consulting",
+      "description": "Product listings, Stripe checkout, order and stock management for small retailers. Monthly subscription, no sales commission. Manchester, UK."
     }
   },
   "approach": {
-    "title": "Discover, Scope, Milestones & Handover | Aremu Consulting",
-    "description": "See how Andrew Aremu delivers projects: discovery, written scope, priced changes, milestones, and handover with code, documentation and tests.",
+    "title": "Bespoke Build Method: Discover, Scope, Milestones, Handover | Aremu Consulting",
+    "description": "The named method behind every bespoke project: discovery, written scope, priced changes, milestones, and handover with code, documentation and tests.",
     "og": {
-      "title": "Discover, Scope, Milestones & Handover | Aremu Consulting",
-      "description": "See how Andrew Aremu delivers projects: discovery, written scope, priced changes, milestones, and handover with code, documentation and tests."
+      "title": "Bespoke Build Method | Aremu Consulting",
+      "description": "The named method behind every bespoke project: discovery, written scope, priced changes, milestones, and handover with code, documentation and tests."
     }
   },
   "contact": {
-    "title": "Book a Project Consultation | Aremu Consulting",
-    "description": "Discuss your website, workflow automation or AI agent project with a solo builder in Manchester. Start with a fit call, then technical discovery and scoping.",
+    "title": "Start a Conversation | Aremu Consulting",
+    "description": "Tell me about your business. Free 30-minute conversation, no obligation. First month of your website subscription is free.",
     "og": {
-      "title": "Book a Project Consultation | Aremu Consulting",
-      "description": "Discuss your website, workflow automation or AI agent project with a solo builder in Manchester. Start with a fit call, then technical discovery and scoping."
+      "title": "Start a Conversation | Aremu Consulting",
+      "description": "Tell me about your business. Free 30-minute conversation, no obligation. First month of your website subscription is free."
     }
   },
   "privacy": {
@@ -57,26 +121,26 @@
   },
   "refund": {
     "title": "Refund & Cancellation Policy | Aremu Consulting",
-    "description": "Read the refund and cancellation policy for Aremu Consulting scoping consultations and milestone-based project work.",
+    "description": "Read the refund and cancellation policy for Aremu Consulting website subscriptions and bespoke project work.",
     "og": {
       "title": "Refund & Cancellation Policy | Aremu Consulting",
-      "description": "Read the refund and cancellation policy for Aremu Consulting scoping consultations and milestone-based project work."
+      "description": "Read the refund and cancellation policy for Aremu Consulting website subscriptions and bespoke project work."
     }
   },
   "blog": {
-    "title": "Field Notes on Automation & AI | Aremu Consulting",
-    "description": "Practical notes on workflow automation, Google Sheets, CRM systems and AI agents for business operators. Cost examples are illustrative estimates.",
+    "title": "Field Notes for Small Business Owners | Aremu Consulting",
+    "description": "Practical articles on websites, online booking, running a small business online, and moving off Wix and GoDaddy. Manchester, UK.",
     "og": {
-      "title": "Field Notes on Automation & AI | Aremu Consulting",
-      "description": "Practical notes on workflow automation, Google Sheets, CRM systems and AI agents for business operators. Cost examples are illustrative estimates."
+      "title": "Field Notes for Small Business Owners | Aremu Consulting",
+      "description": "Practical articles on websites, online booking, running a small business online, and moving off Wix and GoDaddy. Manchester, UK."
     }
   },
   "projects": {
-    "title": "Projects & Case Studies | Aremu Consulting",
-    "description": "Explore Aremu Consulting projects and case studies: meal-prep software, invoice processing, CRM integrations and document automation.",
+    "title": "Client Case Studies | Aremu Consulting",
+    "description": "Five real client projects: meal-prep software, claims automation, invoice processing, CRM integration. Full problem/architecture/outcome breakdowns.",
     "og": {
-      "title": "Projects & Case Studies | Aremu Consulting",
-      "description": "Explore Aremu Consulting projects and case studies: meal-prep software, invoice processing, CRM integrations and document automation."
+      "title": "Client Case Studies | Aremu Consulting",
+      "description": "Five real client projects: meal-prep software, claims automation, invoice processing, CRM integration. Full problem/architecture/outcome breakdowns."
     }
   }
 }

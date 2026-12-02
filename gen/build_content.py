@@ -100,9 +100,13 @@ def build_head(title, description, canonical_path, og_type, ld, meta=None):
 def build_header(active_blog=False, active_projects=False):
     h = read(os.path.join(PARTIAL_DIR, "header.html"))
     subs = {
+        "{{BASE}}": "",
         "{{ACTIVE_INDEX}}": "",
+        "{{ACTIVE_OFFER}}": "",
+        "{{ACTIVE_NICHES}}": "",
         "{{ACTIVE_SERVICES}}": "",
         "{{ACTIVE_APPROACH}}": "",
+        "{{ACTIVE_BESPOKE}}": "",
         "{{ACTIVE_PROJECTS}}": ' class="active"' if active_projects else "",
         "{{ACTIVE_BLOG}}": ' class="active"' if active_blog else "",
         "{{ACTIVE_CONTACT}}": "",
@@ -114,7 +118,9 @@ def build_header(active_blog=False, active_projects=False):
 
 def build_footer():
     f = read(os.path.join(PARTIAL_DIR, "footer.html"))
-    return f.replace("{{YEAR}}", "2026")
+    f = f.replace("{{YEAR}}", "2026")
+    f = f.replace("{{BASE}}", "")
+    return f
 
 
 ORG = {"@id": BUSINESS["@id"]}
@@ -432,11 +438,19 @@ def project_body(p, shots):
 def write_sitemap(blog, projects):
     urls = [
         ("", "1.0"),
-        ("services.html", "0.9"),
-        ("approach.html", "0.8"),
+        ("how-it-works.html", "0.9"),
+        ("niches.html", "0.8"),
+        ("bespoke.html", "0.8"),
+        ("niche-meal-prep.html", "0.9"),
+        ("niche-cafe-food.html", "0.8"),
+        ("niche-salon-beauty.html", "0.8"),
+        ("niche-trades-services.html", "0.8"),
+        ("niche-tutors-coaches.html", "0.8"),
+        ("niche-small-retailers.html", "0.8"),
+        ("approach.html", "0.6"),
         ("projects.html", "0.9"),
         ("blog.html", "0.9"),
-        ("contact.html", "0.8"),
+        ("contact.html", "0.9"),
         ("privacy.html", "0.3"),
         ("terms.html", "0.3"),
         ("cookies.html", "0.3"),
@@ -471,7 +485,25 @@ def write_robots():
 
 
 def write_vercel(blog, projects):
+    # Retired blog post slugs — all redirect to /blog
+    retired_blog_slugs = [
+        "agile-support-hidden-backlog-costs-smbs-25k-yearly",
+        "customer-onboarding-emails-churn-costs",
+        "email-inbox-automation-smb-liability",
+        "google-sheets-collaboration-sabotaging-agency",
+        "google-sheets-free-trap",
+        "infallible-inventory-gut-revenue-black-hole",
+        "inventory-sync-failures",
+        "lead-qualification-manual-sales-waste-smb",
+        "manual-inventory-cost",
+        "manual-onboarding-turnover-cost-smb",
+        "multi-user-sheets-team-chaos-costs-smbs-30k-yearly",
+        "plug-and-play-integrations-silent-assassins",
+        "shopify-inventory-sync-oversell-nightmare",
+        "why-we-build-on-google-sheets",
+    ]
     redirects = [
+        {"source": "/services", "destination": "/bespoke", "statusCode": 308},
         {"source": "/blog/:slug((?!\\.html$).*)", "destination": "/blog-:slug", "statusCode": 308},
         {"source": "/case-studies/:slug((?!\\.html$).*)", "destination": "/project-:slug", "statusCode": 308},
         {"source": "/lab/:path*", "destination": "/blog", "statusCode": 308},
@@ -479,6 +511,8 @@ def write_vercel(blog, projects):
         {"source": "/lab", "destination": "/blog", "statusCode": 308},
         {"source": "/consultation", "destination": "/contact", "statusCode": 308},
     ]
+    for slug in retired_blog_slugs:
+        redirects.append({"source": f"/blog-{slug}", "destination": "/blog", "statusCode": 308})
     cfg = {"cleanUrls": True, "trailingSlash": False, "redirects": redirects}
     with open(os.path.join(ROOT, "vercel.json"), "w", encoding="utf-8") as fh:
         json.dump(cfg, fh, indent=2)

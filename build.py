@@ -1,18 +1,11 @@
 #!/usr/bin/env python3
-"""Assemble the Aremu Consulting 4-page static site (DESIGN.md contract).
+"""Assemble the Aremu Consulting static site.
 
 Reads parts/ (tokens.json, styles.css, partials, pages) plus generated
 build/assets/*.svg and self-hosted woff2 in build/assets/fonts/, and writes
-fully self-contained pages to the project root (index.html, services.html,
-approach.html, contact.html) with zero external requests: every page inlines
-the full shared CSS (including @font-face) in a <style> tag and generated
-SVGs as inline markup.
-
-Layout of each output page:
-    head.html (doctype, <head>, skip-link, <body>)
-    header.html (mono wordmark + nav + CTA)
-    parts/pages/<page>.html  (main content)
-    footer.html (footer + close)
+fully self-contained pages to the project root with zero external requests:
+every page inlines the full shared CSS (including @font-face) in a <style>
+tag and generated SVGs as inline markup.
 
 Usage: python3 build.py
 """
@@ -29,7 +22,82 @@ PARTIAL_DIR = os.path.join(PARTS, "partials")
 ASSETS = os.path.join(ROOT, "build", "assets")
 FONTS = os.path.join(ASSETS, "fonts")
 
-PAGES = ["index", "services", "approach", "contact", "privacy", "terms", "cookies", "refund"]
+PAGES = [
+    "index",
+    "how-it-works",
+    "niches",
+    "bespoke",
+    "niche-meal-prep",
+    "niche-cafe-food",
+    "niche-salon-beauty",
+    "niche-trades-services",
+    "niche-tutors-coaches",
+    "niche-small-retailers",
+    "approach",
+    "contact",
+    "privacy",
+    "terms",
+    "cookies",
+    "refund",
+]
+
+# Service schema nodes for niche pages
+NICHE_SERVICE_LD = {
+    "niche-meal-prep": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Website and app for meal-prep businesses",
+        "description": "Online ordering, recipe management, batch counts, shopping lists, and delivery labels for meal-prep businesses. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+    "niche-cafe-food": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Website for cafés and food businesses",
+        "description": "Pre-orders, table booking, daily specials, and local SEO for cafés and food businesses. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+    "niche-salon-beauty": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Website and booking system for salons and beauty businesses",
+        "description": "Online appointment booking, automated reminders, service menu, and local SEO for salons and beauty businesses. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+    "niche-trades-services": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Website for trades and services businesses",
+        "description": "Local SEO, online quote requests, job booking, and testimonials for trades businesses. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+    "niche-tutors-coaches": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Website and booking for tutors and coaches",
+        "description": "Session and class booking, course pages, credentials, and local SEO for tutors and coaches. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+    "niche-small-retailers": {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Online shop for small retailers",
+        "description": "Product listings, Stripe checkout, order management, and stock management for small retailers. Subscription, Manchester UK.",
+        "provider": {"@id": "https://www.aremuconsulting.com/#business"},
+        "areaServed": "United Kingdom",
+        "serviceType": "Website subscription",
+    },
+}
 
 
 def read(path):
@@ -94,20 +162,24 @@ def assemble(page_name):
     footer = read(os.path.join(PARTIAL_DIR, "footer.html"))
     page = read(os.path.join(PAGE_DIR, page_name + ".html"))
 
-    nav_classes = {p: "" for p in PAGES}
-    nav_classes[page_name] = ' class="active"'
+    is_niche = page_name.startswith("niche-")
+    ld = [NICHE_SERVICE_LD[page_name]] if page_name in NICHE_SERVICE_LD else None
 
     substitutions = {
         "{{CSS}}": full_css,
-        "{{ACTIVE_INDEX}}": nav_classes["index"],
-        "{{ACTIVE_SERVICES}}": nav_classes["services"],
-        "{{ACTIVE_APPROACH}}": nav_classes["approach"],
+        "{{BASE}}": "",
+        "{{ACTIVE_INDEX}}": ' class="active"' if page_name == "index" else "",
+        "{{ACTIVE_OFFER}}": ' class="active"' if page_name == "how-it-works" else "",
+        "{{ACTIVE_NICHES}}": ' class="active"' if (page_name == "niches" or is_niche) else "",
         "{{ACTIVE_PROJECTS}}": "",
         "{{ACTIVE_BLOG}}": "",
-        "{{ACTIVE_CONTACT}}": nav_classes["contact"],
+        "{{ACTIVE_BESPOKE}}": ' class="active"' if page_name == "bespoke" else "",
+        "{{ACTIVE_CONTACT}}": ' class="active"' if page_name == "contact" else "",
+        "{{ACTIVE_SERVICES}}": "",
+        "{{ACTIVE_APPROACH}}": ' class="active"' if page_name == "approach" else "",
         "{{YEAR}}": "2026",
     }
-    substitutions.update(head_substitutions(SITE_META[page_name], page_name + ".html"))
+    substitutions.update(head_substitutions(SITE_META[page_name], page_name + ".html", ld=ld))
     # Inject generated SVGs (inline by file read).
     for key, value in svg_assets().items():
         substitutions.setdefault(key, value)

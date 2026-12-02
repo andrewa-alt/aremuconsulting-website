@@ -59,6 +59,7 @@ PROJECTS = [
             "</ol>"
             "<h2>Under the hood</h2>"
             "<p>FastAPI and SQLite on the backend, a dependency-free vanilla JS frontend, a mobile-first dark theme built for the kitchen, and OR-Tools routing for deliveries. No cloud required: it runs on a laptop in the kitchen at localhost:8000, and the whole database is a single portable file.</p>"
+            "<p><strong>On the subscription plan:</strong> The meal-prep website subscription on this site includes a hosted, configured MealPrep.exe instance — your ordering page, menu planner, and operations tool in one monthly fee. <a href=\"niche-meal-prep.html\">See the meal-prep subscription.</a></p>"
         ),
         "stats": [
             {"value": "818", "label": "USDA ingredients imported"},
@@ -104,6 +105,7 @@ PROJECTS = [
             "<li><strong>Unified operations dashboard</strong> — campaign summaries, phone-number stats, and agent metrics land in one central Google Sheet.</li>"
             "<li><strong>Set-and-forget reliability</strong> — it watches the inbox 24/7, marks reports as read once processed, and scales from 100 to 10,000 calls without more staff.</li>"
             "</ul>"
+            "<p><strong>Bespoke build:</strong> This was scoped, designed, and delivered to fit one client's exact reporting workflow — not a standard subscription product. If your operations problem doesn't fit a template, the bespoke track is the route in. <a href=\"bespoke.html\">See bespoke builds.</a></p>"
         ),
         "stats": [
             {"value": "24/7", "label": "inbox monitoring"},
@@ -149,6 +151,7 @@ PROJECTS = [
             "<li><strong>Zero-touch data management</strong> — every detail, from registration numbers to accident notes, syncs straight into Zoho CRM with no typing or missed fields.</li>"
             "<li><strong>Protects repair volume</strong> — it identifies clients who hold choice-of-repairer in their policy and proactively educates them on their rights, keeping vehicles in your network.</li>"
             "</ul>"
+            "<p><strong>Bespoke build:</strong> This was scoped, designed, and delivered to fit one firm's exact triage and CRM workflow — not a standard subscription product. If your claims process has specific requirements, the bespoke track is the route in. <a href=\"bespoke.html\">See bespoke builds.</a></p>"
         ),
         "stats": [
             {"value": "24/7", "label": "digital triage"},

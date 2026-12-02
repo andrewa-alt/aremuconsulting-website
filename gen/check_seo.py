@@ -79,7 +79,10 @@ def check():
         for key in ["og:title", "og:description", "og:image", "og:image:alt", "twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"]:
             assert metas[key], name + ": " + key
         nodes = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', head).group(1))
-        business = [n for n in nodes if n.get("@type") == "LocalBusiness"]
+        def is_local_biz(n):
+            t = n.get("@type", "")
+            return t == "LocalBusiness" or (isinstance(t, list) and "LocalBusiness" in t)
+        business = [n for n in nodes if is_local_biz(n)]
         assert len(business) == 1 and business[0]["name"] == "Aremu Consulting Ltd"
         assert not {"telephone", "email", "openingHours", "openingHoursSpecification"} & business[0].keys()
         assert business[0]["address"]["addressLocality"] == "Manchester"

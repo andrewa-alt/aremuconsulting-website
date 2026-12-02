@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("js");</script>
-<title>Field Notes on Automation &amp; AI | Aremu Consulting</title>
-<meta name="description" content="Practical notes on workflow automation, Google Sheets, CRM systems and AI agents for business operators. Cost examples are illustrative estimates.">
+<title>Field Notes for Small Business Owners | Aremu Consulting</title>
+<meta name="description" content="Practical articles on websites, online booking, running a small business online, and moving off Wix and GoDaddy. Manchester, UK.">
 <link rel="canonical" href="https://www.aremuconsulting.com/blog">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aremu Consulting">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Field Notes on Automation &amp; AI | Aremu Consulting">
-<meta property="og:description" content="Practical notes on workflow automation, Google Sheets, CRM systems and AI agents for business operators. Cost examples are illustrative estimates.">
+<meta property="og:title" content="Field Notes for Small Business Owners | Aremu Consulting">
+<meta property="og:description" content="Practical articles on websites, online booking, running a small business online, and moving off Wix and GoDaddy. Manchester, UK.">
 <meta property="og:url" content="https://www.aremuconsulting.com/blog">
-<meta property="og:image" content="https://www.aremuconsulting.com/build/assets/logo.png">
+<meta property="og:image" content="https://www.aremuconsulting.com/build/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="160">
-<meta property="og:image:height" content="160">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aremu Consulting logo">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Field Notes on Automation &amp; AI | Aremu Consulting">
-<meta name="twitter:description" content="Practical notes on workflow automation, Google Sheets, CRM systems and AI agents for business operators. Cost examples are illustrative estimates.">
-<meta name="twitter:image" content="https://www.aremuconsulting.com/build/assets/logo.png">
+<meta name="twitter:title" content="Field Notes for Small Business Owners | Aremu Consulting">
+<meta name="twitter:description" content="Practical articles on websites, online booking, running a small business online, and moving off Wix and GoDaddy. Manchester, UK.">
+<meta name="twitter:image" content="https://www.aremuconsulting.com/build/assets/og-image.png">
 <meta name="twitter:image:alt" content="Aremu Consulting logo">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.aremuconsulting.com/#business","name":"Aremu Consulting Ltd","url":"https://www.aremuconsulting.com/","description":"Solo-builder consultancy in Manchester, UK, providing custom website and app builds, workflow and CRM automation, and custom AI agent development.","founder":{"@type":"Person","name":"Andrew Aremu"},"address":{"@type":"PostalAddress","addressLocality":"Manchester","addressCountry":"GB"}},{"@context":"https://schema.org","@type":"CollectionPage","name":"Field notes — Aremu Consulting","description":"Automation, AI agents, and workflows for operators.","url":"https://www.aremuconsulting.com/blog","publisher":{"@id":"https://www.aremuconsulting.com/#business"}}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LocalBusiness","ProfessionalService"],"@id":"https://www.aremuconsulting.com/#business","name":"Aremu Consulting Ltd","url":"https://www.aremuconsulting.com/","description":"Website subscriptions, booking systems, and operations software for small businesses. Manchester, UK.","founder":{"@type":"Person","name":"Andrew Aremu"},"address":{"@type":"PostalAddress","addressLocality":"Manchester","addressRegion":"Greater Manchester","addressCountry":"GB"},"areaServed":"United Kingdom","priceRange":"£","knowsAbout":["Website development","Online booking systems","Business automation","Small business software"]},{"@context":"https://schema.org","@type":"CollectionPage","name":"Field notes — Aremu Consulting","description":"Automation, AI agents, and workflows for operators.","url":"https://www.aremuconsulting.com/blog","publisher":{"@id":"https://www.aremuconsulting.com/#business"}}]</script>
 <style>
 :root {
   --paper: #F5F6F6;
@@ -804,6 +804,129 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
 .lightbox-nav { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 14px; border-top: 1px solid var(--rule); background: var(--sheet); }
 .lightbox-counter { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
 
+/* ---- Homepage Gate 1: subscription shapes ---- */
+.shape-stack { margin-top: 22px; }
+.shape-row {
+  padding: 22px 0;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  gap: 6px;
+}
+.shape-row:last-child { border-bottom: 1px solid var(--rule); }
+.shape-name {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.shape-desc { font-size: 1.02rem; color: var(--ink); max-width: 60ch; }
+.shape-what {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  max-width: 68ch;
+}
+.shape-example {
+  margin-top: 10px;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  padding: 12px 16px;
+  display: grid;
+  gap: 4px;
+  max-width: 60ch;
+}
+.shape-ex-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+.shape-ex-text { font-size: 0.95rem; color: var(--ink-soft); }
+.shape-note {
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--muted);
+  max-width: 68ch;
+}
+.shape-note a { color: var(--accent); }
+
+/* ---- Homepage Gate 1: niche grid ---- */
+.niche-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  margin-top: 22px;
+}
+.niche-card {
+  background: var(--sheet);
+  padding: 22px 20px 18px;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.niche-name {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+.niche-line { font-size: 0.93rem; color: var(--ink-soft); margin: 0; max-width: 100%; }
+.niche-link { margin-top: 6px; }
+@media (max-width: 860px) {
+  .niche-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .niche-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Homepage Gate 1: proof screenshots ---- */
+.proof-screenshots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+.proof-fig {
+  margin: 0;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  overflow: hidden;
+}
+.proof-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--rule);
+}
+.proof-fig figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  padding: 8px 12px;
+}
+.proof-cs-link { margin-top: 20px; }
+@media (max-width: 700px) {
+  .proof-screenshots { grid-template-columns: 1fr; }
+}
+
+/* ---- Homepage Gate 1: bespoke footnote ---- */
+.bespoke-note {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--muted);
+  max-width: 68ch;
+  line-height: 1.65;
+}
+.bespoke-note a { color: var(--accent); }
+
 </style>
 <!-- Privacy-friendly analytics by Plausible -->
 <script async src="https://analytics.aremuconsulting.com/js/pa-rKj7qu4-N16xbuTQ8kEWf.js"></script>
@@ -825,29 +948,31 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
     </a>
     <nav class="site-nav" aria-label="Primary">
       <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="approach.html">Approach</a>
-      <a href="projects.html">Projects</a>
-      <a href="blog.html" class="active">Blog</a>
-      <a href="contact.html">Contact</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="niches.html">For your business</a>
+      <a href="projects.html">Case studies</a>
+      <a href="bespoke.html">Bespoke</a>
+      <a href="contact.html">Start here</a>
     </nav>
-    <a class="btn btn-primary nav-cta" href="contact.html">Book a free fit call</a>
+    <a class="btn btn-primary nav-cta" href="contact.html">Start free &mdash; first month on us</a>
   </div>
-</header><main id="main" class="page"><div class="hero"><div class="hero-inner"><h1>Field notes</h1><p class="lede">Automation, AI agents, and the workflows that give you your week back — written for operators, not tool vendors.</p></div></div><div class="page-inner"><ol class="post-list"><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>23 Mar 2026</span></p><h2 class="entry-title"><a href="blog-plug-and-play-integrations-silent-assassins">Integration Drift: The Real Cost of &#x27;Plug-and-Play&#x27; Connectors</a></h2><p class="entry-excerpt">You deploy a shiny new integration, feeling like a tech wizard, only to watch it morph into a data-munching gremlin over time. Yeah, I&#x27;ve seen it. Those…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>18 Mar 2026</span></p><h2 class="entry-title"><a href="blog-shopify-inventory-sync-oversell-nightmare">Shopify Inventory Sync: Preventing Oversells</a></h2><p class="entry-excerpt">Let&#x27;s be brutally honest. You think your Shopify inventory sync is humming along, a well-oiled machine keeping your stock levels looking pristine. You pat…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>16 Mar 2026</span></p><h2 class="entry-title"><a href="blog-infallible-inventory-gut-revenue-black-hole">Inventory by Instinct: The Revenue You Can&#x27;t See</a></h2><p class="entry-excerpt">Let&#x27;s face it, you&#x27;re a rockstar. You&#x27;ve poured your heart, soul, and countless hours into building your business from the ground up. You know your product…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>6 Mar 2026</span></p><h2 class="entry-title"><a href="blog-agile-support-hidden-backlog-costs-smbs-25k-yearly">The Hidden Cost of an Unmonitored Support Inbox</a></h2><p class="entry-excerpt">So, you&#x27;ve fully embraced the digital revolution, have you? Chat widgets are popping onto your website, a constant stream of social media DMs is buzzing with…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>6 Mar 2026</span></p><h2 class="entry-title"><a href="blog-lead-qualification-manual-sales-waste-smb">Manual Lead Qualification: The Hidden Sales-Time Cost</a></h2><p class="entry-excerpt">Let&#x27;s be brutally honest for a moment. That &quot;smart&quot; lead qualification process you&#x27;ve painstakingly built? It&#x27;s probably a £25,000-a-year revenue drain and a…</p></li><li class="entry"><p class="post-meta"><span class="cat">Workflow</span><span>6 Mar 2026</span></p><h2 class="entry-title"><a href="blog-manual-onboarding-turnover-cost-smb">Manual Onboarding: A Hidden Driver of New-Hire Turnover</a></h2><p class="entry-excerpt">Let&#x27;s be brutally honest. In the exhilarating, often chaotic world of small-to-medium businesses (SMBs), every hour, every penny, and every ounce of energy is…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>4 Mar 2026</span></p><h2 class="entry-title"><a href="blog-customer-onboarding-emails-churn-costs">Customer Onboarding Emails: The Churn Risk Hiding in Plain Sight</a></h2><p class="entry-excerpt">Let&#x27;s talk about your “quick” customer onboarding emails. The ones you fire off with a cheerful “Welcome aboard!” that feel like a win. You&#x27;ve closed the deal…</p></li><li class="entry"><p class="post-meta"><span class="cat">Google Sheets</span><span>4 Mar 2026</span></p><h2 class="entry-title"><a href="blog-multi-user-sheets-team-chaos-costs-smbs-30k-yearly">Multi-User Google Sheets: Preventing Team Chaos</a></h2><p class="entry-excerpt">Let&#x27;s talk about spreadsheets. Those ubiquitous digital canvases I use to track everything from my pizza orders to my company&#x27;s quarterly earnings. They&#x27;re…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>2 Mar 2026</span></p><h2 class="entry-title"><a href="blog-email-inbox-automation-smb-liability">Is Your Team&#x27;s Email Inbox the Biggest Unmanaged Risk?</a></h2><p class="entry-excerpt">Let&#x27;s get straight to the point. For many of you reading this – the backbone the global economy, the thriving 5-50 employee-strong small and medium-sized…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>1 Mar 2026</span></p><h2 class="entry-title"><a href="blog-google-sheets-free-trap">How to Make Google Sheets Work Like an Enterprise System (Without the Cost)</a></h2><p class="entry-excerpt">The Real Cost Isn&#x27;t the Tool — It&#x27;s the Busywork For many Small and Medium-sized Businesses (SMBs), Google Sheets is the backbone of operations: financial…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>1 Mar 2026</span></p><h2 class="entry-title"><a href="blog-why-we-build-on-google-sheets">Why I Build On Google Sheets (Not Replace It)</a></h2><p class="entry-excerpt">The Migration Trap There&#x27;s a pattern in automation consulting that drives me crazy: Client has a problem with their Google Sheets workflow. Consultant…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>25 Feb 2026</span></p><h2 class="entry-title"><a href="blog-inventory-sync-failures">Inventory Sync Failures: The Quiet Drag on Your Warehouse</a></h2><p class="entry-excerpt">Your real-time inventory sync is failing. Not dramatically—quietly. While you sleep, while you focus on marketing, while your team processes orders, your…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>25 Feb 2026</span></p><h2 class="entry-title"><a href="blog-manual-inventory-cost">The Real Cost of Manual Inventory Tracking</a></h2><p class="entry-excerpt">Manual inventory management, often viewed through the lens of initial cost-saving and simplicity, is a deceptive siren song for many small to medium-sized…</p></li><li class="entry"><p class="post-meta"><span class="cat">Automation</span><span>20 Feb 2026</span></p><h2 class="entry-title"><a href="blog-google-sheets-collaboration-sabotaging-agency">How to Fix Google Sheets Collaboration (Without Switching Tools)</a></h2><p class="entry-excerpt">Real-time collaboration in Google Sheets is a feature, not a flaw. The problem isn&#x27;t that multiple people can edit simultaneously — it&#x27;s that most teams do it…</p></li></ol><p class="disclosure">Figures referenced across these notes are illustrative estimates for a typical business — not audited client results.</p></div></main><footer class="site-footer">
+</header>
+<main id="main" class="page"><div class="hero"><div class="hero-inner"><h1>Field notes</h1><p class="lede">Automation, AI agents, and the workflows that give you your week back — written for operators, not tool vendors.</p></div></div><div class="page-inner"><ol class="post-list"></ol><p class="disclosure">Figures referenced across these notes are illustrative estimates for a typical business — not audited client results.</p></div></main><footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col footer-about">
       <p class="footer-brand">Aremu Consulting Ltd</p>
-      <p class="footer-tag">Solo builder: web and app builds, workflow and CRM automation, and custom AI agents for small-to-medium businesses. All custom-scope, project-based.</p>
+      <p class="footer-tag">A website that runs your business, not just advertises it. Online booking, ordering, and admin for small businesses across the UK. Month-to-month, no contract, first month free.</p>
     </div>
     <nav class="footer-col" aria-label="Footer">
       <p class="footer-head">Explore</p>
       <ul class="footer-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="approach.html">Approach</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="niches.html">For your business</a></li>
+        <li><a href="projects.html">Case studies</a></li>
+        <li><a href="bespoke.html">Bespoke</a></li>
+        <li><a href="blog.html">Field notes</a></li>
+        <li><a href="contact.html">Start here</a></li>
       </ul>
     </nav>
     <nav class="footer-col" aria-label="Legal">
@@ -863,15 +988,15 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
       <p class="footer-head">Contact</p>
       <p class="footer-line">Bartle House, 9 Oxford Court</p>
       <p class="footer-line">Manchester, M2 3WQ</p>
-      <p class="footer-line">Online consultations only — inquiries via the Contact page form.</p>
+      <p class="footer-line">Online consultations only &mdash; inquiries via the Start here page.</p>
     </div>
     <div class="footer-col footer-cta">
-      <a class="btn btn-primary" href="contact.html">Book a free fit call</a>
-      <p class="footer-micro">Free 15-minute fit call, then a paid discovery credited against any build.</p>
+      <a class="btn btn-primary" href="contact.html">Start here &mdash; it&rsquo;s free</a>
+      <p class="footer-micro">First month free. No contract. Cancel any time.</p>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Aremu Consulting Ltd · Company No. 16401865 · Registered office: Bartle House, 9 Oxford Court, Manchester, M2 3WQ.</p>
+    <p>&copy; 2026 Aremu Consulting Ltd &middot; Company No. 16401865 &middot; Registered office: Bartle House, 9 Oxford Court, Manchester, M2 3WQ.</p>
     <a class="footer-admin-link" href="https://admin.aremuconsulting.com" rel="noopener">Admin Login</a>
   </div>
 </footer>

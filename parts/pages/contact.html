@@ -1,115 +1,113 @@
 <main id="main" class="page">
   <section class="hero">
     <div class="hero-inner">
-      <h1>Book a free 15-minute fit call.</h1>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#intake">Request your fit call</a>
+      <div class="hero-text">
+        <h1>Start here &mdash; tell me about your business.</h1>
+        <p class="lede">The first month is free. That&rsquo;s when we build it. No setup fee, no contract, nothing to pay until it&rsquo;s live and you&rsquo;re happy with it. Start with a free 30-minute conversation.</p>
       </div>
-      <p class="lede">Start with a free 15-minute call, no obligation. If it's a fit, a paid discovery/audit follows, credited against any signed build.</p>
+      <div class="hero-actions" style="margin-top:22px;">
+        <a class="btn btn-primary" href="#intake">Start the conversation</a>
+      </div>
     </div>
   </section>
 
-  <section class="contact-offer" aria-label="The consultation offer">
-    <div class="page-inner">
-      <h2>How it works</h2>
-      <p>Inquiry → qualification → fit call. Send the intake below. Segun reviews and qualifies every inquiry first, replying within one working day to confirm whether it's worth a call. If it is, we book a free 15-minute fit call with Andrew — no charge, no obligation, and no scope work.</p>
-      <p>If the fit call goes well, the next step is the scoping consultation: a working session that produces a defined problem statement, a proposed architecture direction, a scope and milestone sketch, and a pricing shape. That is the product you are buying first; everything after it is a decision you make with that information in writing.</p>
-      <p style="margin-top:12px;"><strong>The scoping consultation is a fixed-scope discovery/audit:</strong> £500-£2,500 depending on depth, credited back against any signed build of £3,000+.</p>
-      <p style="margin-top:12px;"><strong>After handover (optional):</strong> care plans and pass-through running costs, described at handover and never sold as a squeeze in the consultation.</p>
+  <section class="authority" aria-label="Core terms">
+    <div class="authority-inner">
+      <span>Free first month</span><span class="tick">&middot;</span>
+      <span>No contract</span><span class="tick">&middot;</span>
+      <span>No setup fee</span><span class="tick">&middot;</span>
+      <span>Cancel any time</span><span class="tick">&middot;</span>
+      <span>30-minute call, no obligation</span>
     </div>
   </section>
 
   <section class="section" id="intake" aria-label="Project intake form">
-    <div class="sec-label">Intake</div>
+    <div class="sec-label">Get in touch</div>
     <div class="sec-body">
-      <h2>Book your free fit call</h2>
-      <p class="lede">Tell us what you're working toward. Segun will review your inquiry and reply within one working day to qualify the fit, then we'll book the 15-minute call with Andrew.</p>
-      <form id="intake-form" class="form-sheet form-grid" action="https://formsubmit.co/segun.a@aremuconsulting.com" method="POST" novalidate>
-        <input type="hidden" name="_subject" value="New Lead: Aremu Consulting Website">
+      <h2>Tell me about your business</h2>
+      <p class="lede">Fill in the form below and I&rsquo;ll come back to you within one working day. We&rsquo;ll arrange a free 30-minute call, talk through what your business does and what you&rsquo;d need, and I&rsquo;ll describe what that would look like &mdash; before anything is built or any money changes hands.</p>
+      <form id="intake-form" class="form-sheet form-grid" action="https://formsubmit.co/andrew@aremuconsulting.com" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="New inquiry: Aremu Consulting Website">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://www.aremuconsulting.com/contact.html?sent=true">
+        <input type="hidden" name="_next" value="https://www.aremuconsulting.com/contact?sent=true">
         <div class="form-field">
-          <label for="f-name">Name</label>
+          <label for="f-name">Your name</label>
           <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-hint">
           <span class="hint" id="f-name-hint">Your full name.</span>
           <span class="error" id="f-name-error" hidden></span>
         </div>
         <div class="form-field">
-          <label for="f-email">Email</label>
+          <label for="f-email">Email address</label>
           <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-hint">
-          <span class="hint" id="f-email-hint">Where Segun will reply within one working day.</span>
+          <span class="hint" id="f-email-hint">I&rsquo;ll reply here within one working day.</span>
           <span class="error" id="f-email-error" hidden></span>
         </div>
         <div class="form-field">
-          <label for="f-company">Company</label>
-          <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="f-company-hint">
-          <span class="hint" id="f-company-hint">Organisation or project name.</span>
-          <span class="error" id="f-company-error" hidden></span>
+          <label for="f-business">Business name</label>
+          <input id="f-business" name="business" type="text" autocomplete="organization" required aria-describedby="f-business-hint">
+          <span class="hint" id="f-business-hint">What&rsquo;s your business called?</span>
+          <span class="error" id="f-business-error" hidden></span>
         </div>
         <div class="form-field">
-          <label for="f-service">Service line</label>
-          <select id="f-service" name="service" required aria-describedby="f-service-hint">
-            <option value="">Choose a service line…</option>
-            <option value="websites">Website &amp; Custom Application Building</option>
-            <option value="automation">Workflow &amp; CRM Automation (n8n + your existing tools)</option>
-            <option value="agents">Custom AI Agent Development</option>
-            <option value="unsure">Not sure yet; needs scoping</option>
+          <label for="f-type">What kind of business?</label>
+          <select id="f-type" name="type" required aria-describedby="f-type-hint">
+            <option value="">Choose the closest one&hellip;</option>
+            <option value="meal-prep">Meal prep or food delivery</option>
+            <option value="cafe">Caf&eacute; or food business</option>
+            <option value="salon">Salon or beauty</option>
+            <option value="trades">Trades or services</option>
+            <option value="tutors">Tutors or coaches</option>
+            <option value="retail">Small retailer</option>
+            <option value="other">Something else</option>
+            <option value="bespoke">Full-scale app or bespoke build</option>
           </select>
-          <span class="hint" id="f-service-hint">The line that best fits.</span>
-          <span class="error" id="f-service-error" hidden></span>
+          <span class="hint" id="f-type-hint">Helps me prepare for the conversation.</span>
+          <span class="error" id="f-type-error" hidden></span>
         </div>
         <div class="form-field full">
-          <label for="f-brief">Brief description</label>
+          <label for="f-brief">What are you looking for?</label>
           <textarea id="f-brief" name="brief" required aria-describedby="f-brief-hint"></textarea>
-          <span class="hint" id="f-brief-hint">What you are trying to achieve, in a few sentences.</span>
+          <span class="hint" id="f-brief-hint">What you want the website to do, what you currently use, and what&rsquo;s not working &mdash; in a few sentences.</span>
           <span class="error" id="f-brief-error" hidden></span>
         </div>
         <div class="form-field full">
-          <label for="f-source">How did you hear about me? <span class="hint">(optional)</span></label>
-          <input id="f-source" name="source" type="text" aria-describedby="f-source-hint">
-          <span class="hint" id="f-source-hint">Optional; helps me understand what brought you here.</span>
+          <label for="f-source">How did you find me? <span class="hint">(optional)</span></label>
+          <input id="f-source" name="source" type="text">
         </div>
         <div class="form-field full">
           <div style="display:flex; gap:12px; align-items:flex-start;">
             <input type="checkbox" id="f-consent" name="consent" required aria-describedby="f-consent-error" style="width:24px; height:24px; flex:none; margin:2px 0 0; accent-color:var(--accent);">
-            <label for="f-consent" style="font-family:var(--font-body); font-size:0.92rem; cursor:pointer;">I consent to Aremu Consulting Ltd processing the personal data I have provided to respond to this enquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</label>
+            <label for="f-consent" style="font-family:var(--font-body); font-size:0.92rem; cursor:pointer;">I consent to Aremu Consulting Ltd processing the personal data I&rsquo;ve provided to respond to this inquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</label>
           </div>
           <span class="error" id="f-consent-error" hidden></span>
         </div>
         <div class="form-field full form-actions">
-          <button class="btn btn-primary" type="submit">Request your free fit call</button>
+          <button class="btn btn-primary" type="submit">Send &mdash; I&rsquo;ll reply within one working day</button>
           <div role="status" id="form-status" aria-live="polite"></div>
         </div>
       </form>
     </div>
   </section>
 
-  <section class="section" aria-label="Location and hours">
-    <div class="sec-label">Location</div>
+  <section class="section" aria-label="What happens next">
+    <div class="sec-label">What next</div>
     <div class="sec-body">
-      <h2>Manchester, UK</h2>
-      <div class="band-row">
-        <span class="band-label">Where</span>
-        <p>Bartle House, 9 Oxford Court, Manchester, M2 3WQ. No storefront — online consultations only.</p>
-      </div>
-      <div class="band-row">
-        <span class="band-label">Hours &amp; contact</span>
-        <p>To keep the inbox free of spam, there is no public phone number or email address. All inquiries come through the form above and are qualified before a call is booked.</p>
-      </div>
+      <h2>What happens after you send the form</h2>
+      <ol class="steps">
+        <li><p><strong>I read it and reply.</strong> Within one working day. If it sounds like a fit, I&rsquo;ll suggest a time to talk.</p></li>
+        <li><p><strong>We have a free 30-minute call.</strong> I&rsquo;ll ask about your business and what you need. No selling, no jargon, no obligation.</p></li>
+        <li><p><strong>I describe what you&rsquo;d get.</strong> After the call, I&rsquo;ll send a plain-English description of the website and what it would include, and what it would cost each month.</p></li>
+        <li><p><strong>You decide.</strong> If you want to go ahead, we start building. First month is free &mdash; you don&rsquo;t pay until it&rsquo;s live and you&rsquo;re happy with it.</p></li>
+      </ol>
     </div>
   </section>
 
-  <section class="section" aria-label="What happens next">
-    <div class="sec-label">Next</div>
+  <section class="section" aria-label="Location">
+    <div class="sec-label">Location</div>
     <div class="sec-body">
-      <h2>What happens next</h2>
-      <ol class="steps">
-        <li><p><strong>Inquiry &amp; qualification.</strong> Send the intake; Segun reviews it and replies within one working day to confirm whether it's worth a call.</p></li>
-        <li><p><strong>Free 15-minute fit call with Andrew.</strong> No charge, no obligation; we decide if there's a fit and a clear next step.</p></li>
-        <li><p><strong>Paid discovery/audit.</strong> £500-£2,500, credited back against a signed build of £3,000+.</p></li>
-        <li><p><strong>Written scope.</strong> Deliverables, a milestone map, and a pricing shape, in writing, before any build decision.</p></li>
-      </ol>
+      <h2>Manchester, UK &mdash; working across the UK</h2>
+      <p>Bartle House, 9 Oxford Court, Manchester, M2 3WQ. All consultations online. Clients across the UK, based in Manchester.</p>
     </div>
   </section>
 </main>
@@ -124,8 +122,8 @@
     { input: document.getElementById("f-email"), error: document.getElementById("f-email-error"), message: "Please enter a valid email address.", validate: function (v) {
         return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
     } },
-    { input: document.getElementById("f-company"), error: document.getElementById("f-company-error"), message: "Please enter your company or project name." },
-    { input: document.getElementById("f-service"), error: document.getElementById("f-service-error"), message: "Please choose a service line." },
+    { input: document.getElementById("f-business"), error: document.getElementById("f-business-error"), message: "Please enter your business name." },
+    { input: document.getElementById("f-type"), error: document.getElementById("f-type-error"), message: "Please choose your business type." },
     { input: document.getElementById("f-brief"), error: document.getElementById("f-brief-error"), message: "Please add a brief description." },
     { input: document.getElementById("f-consent"), error: document.getElementById("f-consent-error"), message: "Please confirm you consent to how your data is used.", validate: function () {
         return document.getElementById("f-consent").checked;
@@ -136,12 +134,10 @@
     var input = entry.input;
     if (valid) {
       input.removeAttribute("aria-invalid");
-      input.setAttribute("aria-describedby", input.id + "-hint");
       entry.error.hidden = true;
       entry.error.textContent = "";
     } else {
       input.setAttribute("aria-invalid", "true");
-      input.setAttribute("aria-describedby", input.id + "-hint " + entry.error.id);
       entry.error.textContent = entry.message;
       entry.error.hidden = false;
     }
@@ -170,13 +166,12 @@
     } else {
       status.setAttribute("role", "status");
       status.textContent = "Sending…";
-      // Valid: allow the native POST to FormSubmit, which returns us to ?sent=true.
     }
   });
 
   if (window.location.search.indexOf("sent=true") !== -1) {
     status.setAttribute("role", "status");
-    status.textContent = "Sent. Segun will review and reply within one working day.";
+    status.textContent = "Sent. I’ll reply within one working day.";
   }
 
   fields.forEach(function (entry) {

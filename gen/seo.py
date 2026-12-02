@@ -13,20 +13,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://www.aremuconsulting.com"
 SITE_META = json.loads((ROOT / "content/site.json").read_text(encoding="utf-8"))
-SHARE_IMAGE = SITE_URL + "/build/assets/logo.png"
+SHARE_IMAGE = SITE_URL + "/build/assets/og-image.png"
 BUSINESS = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": ["LocalBusiness", "ProfessionalService"],
     "@id": SITE_URL + "/#business",
     "name": "Aremu Consulting Ltd",
     "url": SITE_URL + "/",
-    "description": "Solo-builder consultancy in Manchester, UK, providing custom website and app builds, workflow and CRM automation, and custom AI agent development.",
+    "description": "Website subscriptions, booking systems, and operations software for small businesses. Manchester, UK.",
     "founder": {"@type": "Person", "name": "Andrew Aremu"},
     "address": {
         "@type": "PostalAddress",
         "addressLocality": "Manchester",
+        "addressRegion": "Greater Manchester",
         "addressCountry": "GB",
     },
+    "areaServed": "United Kingdom",
+    "priceRange": "£",
+    "knowsAbout": ["Website development", "Online booking systems", "Business automation", "Small business software"],
 }
 
 

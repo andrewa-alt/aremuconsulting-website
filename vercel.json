@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/services",
+      "destination": "/bespoke",
+      "statusCode": 308
+    },
+    {
       "source": "/blog/:slug((?!\\.html$).*)",
       "destination": "/blog-:slug",
       "statusCode": 308
@@ -30,6 +35,76 @@
     {
       "source": "/consultation",
       "destination": "/contact",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-agile-support-hidden-backlog-costs-smbs-25k-yearly",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-customer-onboarding-emails-churn-costs",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-email-inbox-automation-smb-liability",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-google-sheets-collaboration-sabotaging-agency",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-google-sheets-free-trap",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-infallible-inventory-gut-revenue-black-hole",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-inventory-sync-failures",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-lead-qualification-manual-sales-waste-smb",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-manual-inventory-cost",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-manual-onboarding-turnover-cost-smb",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-multi-user-sheets-team-chaos-costs-smbs-30k-yearly",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-plug-and-play-integrations-silent-assassins",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-shopify-inventory-sync-oversell-nightmare",
+      "destination": "/blog",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog-why-we-build-on-google-sheets",
+      "destination": "/blog",
       "statusCode": 308
     }
   ]
