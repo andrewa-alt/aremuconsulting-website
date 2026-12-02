@@ -806,6 +806,129 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
 .lightbox-nav { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 14px; border-top: 1px solid var(--rule); background: var(--sheet); }
 .lightbox-counter { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
 
+/* ---- Homepage Gate 1: subscription shapes ---- */
+.shape-stack { margin-top: 22px; }
+.shape-row {
+  padding: 22px 0;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  gap: 6px;
+}
+.shape-row:last-child { border-bottom: 1px solid var(--rule); }
+.shape-name {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.shape-desc { font-size: 1.02rem; color: var(--ink); max-width: 60ch; }
+.shape-what {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  max-width: 68ch;
+}
+.shape-example {
+  margin-top: 10px;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  padding: 12px 16px;
+  display: grid;
+  gap: 4px;
+  max-width: 60ch;
+}
+.shape-ex-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+.shape-ex-text { font-size: 0.95rem; color: var(--ink-soft); }
+.shape-note {
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--muted);
+  max-width: 68ch;
+}
+.shape-note a { color: var(--accent); }
+
+/* ---- Homepage Gate 1: niche grid ---- */
+.niche-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  margin-top: 22px;
+}
+.niche-card {
+  background: var(--sheet);
+  padding: 22px 20px 18px;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.niche-name {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+.niche-line { font-size: 0.93rem; color: var(--ink-soft); margin: 0; max-width: 100%; }
+.niche-link { margin-top: 6px; }
+@media (max-width: 860px) {
+  .niche-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .niche-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Homepage Gate 1: proof screenshots ---- */
+.proof-screenshots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+.proof-fig {
+  margin: 0;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  overflow: hidden;
+}
+.proof-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--rule);
+}
+.proof-fig figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  padding: 8px 12px;
+}
+.proof-cs-link { margin-top: 20px; }
+@media (max-width: 700px) {
+  .proof-screenshots { grid-template-columns: 1fr; }
+}
+
+/* ---- Homepage Gate 1: bespoke footnote ---- */
+.bespoke-note {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--muted);
+  max-width: 68ch;
+  line-height: 1.65;
+}
+.bespoke-note a { color: var(--accent); }
+
 </style>
 <!-- Privacy-friendly analytics by Plausible -->
 <script async src="https://analytics.aremuconsulting.com/js/pa-rKj7qu4-N16xbuTQ8kEWf.js"></script>
@@ -839,351 +962,131 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-text">
-        <h1 class="h1-display">Ship the thing that runs the thing.</h1>
-        <p class="lede">One senior builder: web apps, workflow automation, and custom AI agents for small-to-medium businesses. Named method. Handover guaranteed. Manchester, UK.</p>
+        <h1 class="h1-display">Your website should take bookings while you sleep.</h1>
+        <p class="lede">A subscription web platform for small businesses in the UK. Free for the first month. No contract. Cancel any time.</p>
       </div>
-
-      <!-- Living system diagram: Discover → Scope → Milestones → Handover -->
-      <div class="pipeline-wrap">
-        <svg class="pipeline-diagram" viewBox="0 0 860 185" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <defs>
-            <pattern id="pd-grid-pat" width="22" height="22" patternUnits="userSpaceOnUse">
-              <path d="M 22 0 L 0 0 0 22" fill="none" class="pd-grid-line-pat"/>
-            </pattern>
-          </defs>
-          <!-- Grid background -->
-          <rect width="860" height="185" fill="url(#pd-grid-pat)" class="pd-grid-bg"/>
-          <!-- Outer frame -->
-          <rect x="2" y="2" width="856" height="181" class="pd-frame"/>
-          <!-- Registration marks (drafting convention) -->
-          <g class="pd-reg">
-            <polyline points="2,14 2,2 14,2"/><polyline points="846,2 858,2 858,14"/>
-            <polyline points="2,171 2,183 14,183"/><polyline points="846,183 858,183 858,171"/>
-          </g>
-
-          <!-- Lead-in indicator (input arrow before S1) -->
-          <line x1="4" y1="70" x2="16" y2="70" class="pd-conn-line"/>
-          <polyline points="11,66 16,70 11,74" class="pd-conn-arrow"/>
-
-          <!-- ── Static gray connector lines ── -->
-          <line x1="168" y1="70" x2="236" y2="70" class="pd-conn-line"/>
-          <polyline points="231,66 236,70 231,74" class="pd-conn-arrow"/>
-          <line x1="386" y1="70" x2="454" y2="70" class="pd-conn-line"/>
-          <polyline points="449,66 454,70 449,74" class="pd-conn-arrow"/>
-          <line x1="622" y1="70" x2="690" y2="70" class="pd-conn-line"/>
-          <polyline points="685,66 690,70 685,74" class="pd-conn-arrow"/>
-
-          <!-- Artifact labels above connectors -->
-          <text x="202" y="62" class="pd-artifact" text-anchor="middle">scope brief</text>
-          <text x="420" y="62" class="pd-artifact" text-anchor="middle">written scope</text>
-          <text x="656" y="62" class="pd-artifact" text-anchor="middle">milestone plan</text>
-
-          <!-- ── GREEN overlays — connectors (drawn under box fills) ── -->
-          <line x1="168" y1="70" x2="236" y2="70" class="pd-green-conn pd-anim-c1"/>
-          <polyline points="231,66 236,70 231,74" class="pd-green-arrow pd-anim-c1"/>
-          <line x1="386" y1="70" x2="454" y2="70" class="pd-green-conn pd-anim-c2"/>
-          <polyline points="449,66 454,70 449,74" class="pd-green-arrow pd-anim-c2"/>
-          <line x1="622" y1="70" x2="690" y2="70" class="pd-green-conn pd-anim-c3"/>
-          <polyline points="685,66 690,70 685,74" class="pd-green-arrow pd-anim-c3"/>
-
-          <!-- ── Box fills (white — hides green connectors running through) ── -->
-          <!-- S1: DISCOVER -->
-          <rect x="16" y="20" width="152" height="100" class="pd-box-fill"/>
-          <!-- S2: SCOPE -->
-          <rect x="236" y="20" width="150" height="100" class="pd-box-fill"/>
-          <!-- S3: MILESTONES -->
-          <rect x="454" y="20" width="168" height="100" class="pd-box-fill"/>
-          <!-- S4: HANDOVER -->
-          <rect x="690" y="20" width="150" height="100" class="pd-box-fill"/>
-
-          <!-- ── Box borders (gray) ── -->
-          <rect x="16" y="20" width="152" height="100" class="pd-box-border"/>
-          <rect x="236" y="20" width="150" height="100" class="pd-box-border"/>
-          <rect x="454" y="20" width="168" height="100" class="pd-box-border"/>
-          <rect x="690" y="20" width="150" height="100" class="pd-box-border"/>
-
-          <!-- ── Box content ── -->
-          <!-- S1 -->
-          <text x="92" y="40" class="pd-stage-num" text-anchor="middle">01</text>
-          <text x="92" y="58" class="pd-stage-name" text-anchor="middle">DISCOVER</text>
-          <line x1="26" y1="66" x2="158" y2="66" class="pd-divider"/>
-          <text x="92" y="82" class="pd-stage-out" text-anchor="middle">problem</text>
-          <text x="92" y="96" class="pd-stage-out" text-anchor="middle">statement</text>
-          <!-- S2 -->
-          <text x="311" y="40" class="pd-stage-num" text-anchor="middle">02</text>
-          <text x="311" y="58" class="pd-stage-name" text-anchor="middle">SCOPE</text>
-          <line x1="246" y1="66" x2="376" y2="66" class="pd-divider"/>
-          <text x="311" y="82" class="pd-stage-out" text-anchor="middle">written scope</text>
-          <text x="311" y="96" class="pd-stage-out" text-anchor="middle">milestone map</text>
-          <!-- S3 -->
-          <text x="538" y="40" class="pd-stage-num" text-anchor="middle">03</text>
-          <text x="538" y="58" class="pd-stage-name" text-anchor="middle">MILESTONES</text>
-          <line x1="464" y1="66" x2="612" y2="66" class="pd-divider"/>
-          <text x="538" y="82" class="pd-stage-out" text-anchor="middle">plan approved</text>
-          <text x="538" y="96" class="pd-stage-out" text-anchor="middle">milestones set</text>
-          <!-- S4 -->
-          <text x="765" y="40" class="pd-stage-num" text-anchor="middle">04</text>
-          <text x="765" y="58" class="pd-stage-name" text-anchor="middle">HANDOVER</text>
-          <line x1="700" y1="66" x2="830" y2="66" class="pd-divider"/>
-          <text x="765" y="82" class="pd-stage-out" text-anchor="middle">code + docs</text>
-          <text x="765" y="96" class="pd-stage-out" text-anchor="middle">+ tests</text>
-
-          <!-- ── Static node dots at junction points ── -->
-          <circle cx="168" cy="70" r="2.5" class="pd-node-static"/>
-          <circle cx="236" cy="70" r="2.5" class="pd-node-static"/>
-          <circle cx="386" cy="70" r="2.5" class="pd-node-static"/>
-          <circle cx="454" cy="70" r="2.5" class="pd-node-static"/>
-          <circle cx="622" cy="70" r="2.5" class="pd-node-static"/>
-          <circle cx="690" cy="70" r="2.5" class="pd-node-static"/>
-
-          <!-- ── GREEN overlays — nodes ── -->
-          <circle cx="168" cy="70" r="3.5" class="pd-green-node pd-anim-c1"/>
-          <circle cx="236" cy="70" r="3.5" class="pd-green-node pd-anim-c1"/>
-          <circle cx="386" cy="70" r="3.5" class="pd-green-node pd-anim-c2"/>
-          <circle cx="454" cy="70" r="3.5" class="pd-green-node pd-anim-c2"/>
-          <circle cx="622" cy="70" r="3.5" class="pd-green-node pd-anim-c3"/>
-          <circle cx="690" cy="70" r="3.5" class="pd-green-node pd-anim-c3"/>
-
-          <!-- ── GREEN overlays — box borders ── -->
-          <rect x="16" y="20" width="152" height="100" class="pd-green-box pd-anim-s1"/>
-          <rect x="236" y="20" width="150" height="100" class="pd-green-box pd-anim-s2"/>
-          <rect x="454" y="20" width="168" height="100" class="pd-green-box pd-anim-s3"/>
-          <rect x="690" y="20" width="150" height="100" class="pd-green-box pd-anim-s4"/>
-
-          <!-- Meta label -->
-          <text x="840" y="179" class="pd-meta-label" text-anchor="end">AREMU METHOD</text>
-        </svg>
-      </div>
-
-      <!-- Hero bottom: CTAs + terminal demo -->
-      <div class="hero-bottom">
-        <div>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="contact.html">Book a free fit call</a>
-            <a class="btn btn-secondary" href="services.html">Explore services</a>
-          </div>
-          <p class="hero-pricing">Entry work from &pound;2,200 &mdash; <a href="services.html">fixed tiers, published up front →</a></p>
-        </div>
-
-        <!-- Terminal micro-demo: what the discovery + scope process looks like -->
-        <div class="terminal-demo" aria-label="Agent log demonstration (demo only)">
-          <div class="td-header">
-            <span class="td-title">agent-log / scope-analysis</span>
-            <span class="td-badge">(demo)</span>
-          </div>
-          <div class="td-body">
-            <div class="td-line td-prompt td-l1">aremu-scope --analyze "claims intake workflow"</div>
-            <div class="td-line td-out td-l2">  Parsing workflow description...</div>
-            <div class="td-line td-out td-l3">  → 7 manual touch-points identified</div>
-            <div class="td-line td-out td-l4">  → Candidate: n8n + Zoho CRM webhook</div>
-            <div class="td-line td-out td-l5">  → Generating written scope...</div>
-            <div class="td-line td-ok td-l6">✓ scope-brief.md  [438 words, 4 milestones]</div>
-            <div class="td-line td-ok td-l7">✓ milestone-map.json  [Discover→Scope→Build→Handover]</div>
-          </div>
-        </div>
+      <div class="hero-actions" style="margin-top:22px;">
+        <a class="btn btn-primary" href="contact.html">Start free &mdash; first month on us</a>
+        <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
       </div>
     </div>
   </section>
 
-  <section class="authority" aria-label="How the work ships">
+  <section class="authority" aria-label="Core offer at a glance">
     <div class="authority-inner">
-      <span>One person, no agency overhead</span><span class="tick">·</span>
-      <span>Named method</span><span class="tick">·</span>
-      <span>Handover guaranteed</span><span class="tick">·</span>
-      <span>Every build ships code + docs + tests</span>
+      <span>Free first month</span><span class="tick">&middot;</span>
+      <span>No contract</span><span class="tick">&middot;</span>
+      <span>Your own domain and branding</span><span class="tick">&middot;</span>
+      <span>Built by a developer, not a template factory</span><span class="tick">&middot;</span>
+      <span>Manchester, UK</span>
     </div>
   </section>
 
-  <section class="section" aria-label="Services overview">
-    <div class="sec-label">Services</div>
+  <section class="section" id="how-it-works" aria-label="Subscription shapes">
+    <div class="sec-label">How it works</div>
     <div class="sec-body">
-      <h2>Three service lines</h2>
-      <p class="lede">I cover the whole build-to-automate journey myself, which keeps the price honest. Each line is custom-scope; every project runs through the same named method.</p>
-      <div class="service-row">
-        <h3>Website &amp; App Build</h3>
-        <div class="service-copy">
-          <p class="service-outcome">A custom application that fits how your business actually works, not a template forced onto your process.</p>
-          <p class="service-how">React/Next.js front-ends and PostgreSQL backends, developer-built, tested, and documented for portals, member systems, and internal tools.</p>
+      <h2>A proper website, built and looked after, from one monthly fee.</h2>
+      <p class="lede">No upfront build cost. No agency retainer. One flat monthly fee covers the build, the hosting, the updates, and an ongoing developer you can actually reach. Three shapes &mdash; scoped to your business after a free fit call.</p>
+      <div class="shape-stack">
+        <div class="shape-row">
+          <div class="shape-name">Starter presence</div>
+          <div class="shape-desc">A clean, fast marketing site &mdash; the digital shopfront that takes enquiries and builds trust while you&rsquo;re busy working.</div>
+          <div class="shape-what">Online enquiry form &nbsp;&middot;&nbsp; About &amp; services pages &nbsp;&middot;&nbsp; Google-ready &nbsp;&middot;&nbsp; Mobile-first &nbsp;&middot;&nbsp; Ongoing updates included</div>
         </div>
-        <a class="more" href="services.html#websites">See Services →</a>
-      </div>
-      <div class="service-row">
-        <h3>Workflow &amp; CRM Automation</h3>
-        <div class="service-copy">
-          <p class="service-outcome">Stop copying data between systems. Connect Zoho, Google Workspace, and your CRM so leads, orders, and reports move themselves.</p>
-          <p class="service-how">Custom n8n workflows, Deluge scripts, and webhooks that run your busywork automatically: no copy-paste, no missed steps.</p>
+        <div class="shape-row">
+          <div class="shape-name">Booking system</div>
+          <div class="shape-desc">Add a live booking or ordering layer &mdash; clients book, pay, or enquire directly from your site. The work comes to you.</div>
+          <div class="shape-what">Online booking + calendar &nbsp;&middot;&nbsp; Stripe payments &nbsp;&middot;&nbsp; Order management &nbsp;&middot;&nbsp; Confirmation emails</div>
         </div>
-        <a class="more" href="services.html#automation">See Services →</a>
-      </div>
-      <div class="service-row">
-        <h3>AI Agent Development</h3>
-        <div class="service-copy">
-          <p class="service-outcome">Autonomous AI workers trained on your own documents to qualify leads, triage inquiries around the clock, and log to your CRM with no human copy-paste.</p>
-          <p class="service-how">Built for a named workflow on advanced harnesses (pi.dev, OpenClaw, Agent Zero), with guardrails and logged behaviour.</p>
+        <div class="shape-row">
+          <div class="shape-name">Operations platform</div>
+          <div class="shape-desc">A full client-facing platform built to your workflow &mdash; ordering, planning, fulfilment, and delivery all in one place.</div>
+          <div class="shape-what">Client portal &nbsp;&middot;&nbsp; Weekly planner &nbsp;&middot;&nbsp; Production &amp; delivery tools &nbsp;&middot;&nbsp; Custom to your operation</div>
+          <div class="shape-example">
+            <span class="shape-ex-label">// worked example &mdash; MealPrep.exe</span>
+            <span class="shape-ex-text">Menu + online ordering + batch planning + shopping lists + delivery routing. Example total: &pound;30/mo, all inclusive.</span>
+          </div>
         </div>
-        <a class="more" href="services.html#agents">See Services →</a>
       </div>
+      <p class="shape-note">Every engagement is custom-scoped to your business after a free fit call. The worked example above shows what a complete operations platform can cost &mdash; it is an example, not a price list. <a href="contact.html">Book a free fit call &rarr;</a></p>
     </div>
   </section>
 
-  <section class="section" aria-label="Method preview">
-    <div class="sec-label">Method</div>
+  <section class="section" aria-label="Who this is for">
+    <div class="sec-label">For your business</div>
     <div class="sec-body">
-      <h2>Discover → Scope → Milestones → Handover</h2>
-      <p class="lede">The named delivery method, published so you can judge predictability before you commit. One &ldquo;you receive&rdquo; line per stage; the full spec is on the Approach page.</p>
-      <div class="method-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="920" height="792" viewBox="0 0 920 792" role="img" aria-labelledby="sig-method-title sig-method-desc">
-<title id="sig-method-title">The named delivery method: Discover, Scope, Milestones, Handover</title>
-<desc id="sig-method-desc">Four drafting-sheet stages stacked on a vertical rail, each showing input, what happens, what you receive, and the handoff artifact.</desc>
-<defs><pattern id="bp" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M 22 0 L 0 0 0 22" fill="none" stroke="#E7EAE9" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D6A4F"/></marker></defs>
-<line x1="34" y1="40" x2="34" y2="728" stroke="#D9DDDC" stroke-width="2"/>
-<g class="sheet">
-<rect x="29" y="54" width="10" height="10" fill="#1D6A4F"/>
-<rect x="62" y="40" width="830" height="150" fill="#FFFFFF" stroke="#D9DDDC" stroke-width="1"/>
-<rect x="62" y="40" width="830" height="150" fill="url(#bp)" opacity="0.5" pointer-events="none"/>
-<rect x="88" y="60" width="12" height="12" fill="#1D6A4F"/>
-<text x="110" y="72" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#1D6A4F" font-weight="600">STAGE 01 · DISCOVER</text>
-<text x="866" y="72" text-anchor="end" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6266">input: brief · current state</text>
-<text x="88" y="102" font-family="Atkinson Hyperlegible, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16181A">Understand the problem before the first fix.</text>
-<text x="88" y="132" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">WHAT HAPPENS</text>
-<text x="198" y="132" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">A working session on the problem, constraints, and the systems you already run.</text>
-<text x="88" y="149" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">YOU RECEIVE</text>
-<text x="198" y="149" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">written problem statement · fit assessment</text>
-<text x="88" y="166" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">HANDOFF</text>
-<text x="198" y="166" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">scope brief</text>
-<line x1="461.0" y1="202.0" x2="493.0" y2="202.0" stroke="#1D6A4F" stroke-width="2" marker-end="url(#arr)"/>
-</g>
-<g class="sheet">
-<rect x="29" y="232" width="10" height="10" fill="#1D6A4F"/>
-<rect x="62" y="218" width="830" height="150" fill="#FFFFFF" stroke="#D9DDDC" stroke-width="1"/>
-<rect x="62" y="218" width="830" height="150" fill="url(#bp)" opacity="0.5" pointer-events="none"/>
-<rect x="88" y="238" width="12" height="12" fill="#1D6A4F"/>
-<text x="110" y="250" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#1D6A4F" font-weight="600">STAGE 02 · SCOPE</text>
-<text x="866" y="250" text-anchor="end" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6266">input: discovery outputs</text>
-<text x="88" y="280" font-family="Atkinson Hyperlegible, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16181A">Scope frozen in writing. Changes priced before done.</text>
-<text x="88" y="310" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">WHAT HAPPENS</text>
-<text x="198" y="310" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">Deliverables, architecture direction, and explicit out-of-scope, written down and agreed.</text>
-<text x="88" y="327" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">YOU RECEIVE</text>
-<text x="198" y="327" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">written scope · milestone map · pricing shape</text>
-<text x="88" y="344" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">HANDOFF</text>
-<text x="198" y="344" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">signed scope</text>
-<line x1="461.0" y1="380.0" x2="493.0" y2="380.0" stroke="#1D6A4F" stroke-width="2" marker-end="url(#arr)"/>
-</g>
-<g class="sheet">
-<rect x="29" y="410" width="10" height="10" fill="#1D6A4F"/>
-<rect x="62" y="396" width="830" height="150" fill="#FFFFFF" stroke="#D9DDDC" stroke-width="1"/>
-<rect x="62" y="396" width="830" height="150" fill="url(#bp)" opacity="0.5" pointer-events="none"/>
-<rect x="88" y="416" width="12" height="12" fill="#1D6A4F"/>
-<text x="110" y="428" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#1D6A4F" font-weight="600">STAGE 03 · MILESTONES</text>
-<text x="866" y="428" text-anchor="end" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6266">input: signed scope</text>
-<text x="88" y="458" font-family="Atkinson Hyperlegible, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16181A">Fixed-price milestones. Nothing drifts.</text>
-<text x="88" y="488" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">WHAT HAPPENS</text>
-<text x="198" y="488" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">The build is split into milestones with a defined done state and a review at every gate.</text>
-<text x="88" y="505" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">YOU RECEIVE</text>
-<text x="198" y="505" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">milestone plan · change-pricing policy</text>
-<text x="88" y="522" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">HANDOFF</text>
-<text x="198" y="522" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">accepted milestones</text>
-<line x1="461.0" y1="558.0" x2="493.0" y2="558.0" stroke="#1D6A4F" stroke-width="2" marker-end="url(#arr)"/>
-</g>
-<g class="sheet">
-<rect x="29" y="588" width="10" height="10" fill="#1D6A4F"/>
-<rect x="62" y="574" width="830" height="150" fill="#FFFFFF" stroke="#D9DDDC" stroke-width="1"/>
-<rect x="62" y="574" width="830" height="150" fill="url(#bp)" opacity="0.5" pointer-events="none"/>
-<rect x="88" y="594" width="12" height="12" fill="#1D6A4F"/>
-<text x="110" y="606" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#1D6A4F" font-weight="600">STAGE 04 · HANDOVER</text>
-<text x="866" y="606" text-anchor="end" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#5C6266">input: accepted milestones</text>
-<text x="88" y="636" font-family="Atkinson Hyperlegible, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#16181A">Ships as a system, not a deliverable.</text>
-<text x="88" y="666" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">WHAT HAPPENS</text>
-<text x="198" y="666" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">Code, docs, tests and a handover session; maintenance offered at handover, not a squeeze.</text>
-<text x="88" y="683" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">YOU RECEIVE</text>
-<text x="198" y="683" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">code · docs · tests · handover session</text>
-<text x="88" y="700" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" transform="rotate(0)" fill="#5C6266">HANDOFF</text>
-<text x="198" y="700" font-family="Martian Mono, Cascadia Code, SF Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#3F4448">production + maintenance decision</text>
-</g>
-</svg></div>
-      <p class="scroll-cue">→ scroll →</p>
-      <ol class="risk-list">
-        <li><strong>Discover:</strong> you leave with a defined problem statement. <em>Why it protects you:</em> we agree what &ldquo;done&rdquo; means before any pricing.</li>
-        <li><strong>Scope:</strong> a written scope, milestone map, and pricing shape. <em>Why it protects you:</em> scope is frozen in writing, so costs don&rsquo;t creep.</li>
-        <li><strong>Milestones:</strong> each stage gates the next. <em>Why it protects you:</em> you approve and pay in stages, never all up front.</li>
-        <li><strong>Handover:</strong> code, docs, tests, and a walkthrough. <em>Why it protects you:</em> you can run it without me; a care plan is optional.</li>
-      </ol>
-      <p style="margin-top:18px;"><a class="more" href="approach.html">See the full method on the Approach page →</a></p>
+      <h2>Built for the businesses that run on trust and repeat customers.</h2>
+      <p class="lede">Every type of business below has its own page &mdash; same subscription model, applied to how your industry actually works.</p>
+      <div class="niche-grid">
+        <div class="niche-card">
+          <div class="niche-name">Meal prep &amp; food delivery</div>
+          <p class="niche-line">Menus, ordering, batch counts, routes &mdash; the whole operation online.</p>
+          <a class="niche-link more" href="for-your-business/meal-prep.html">Meal prep &rarr;</a>
+        </div>
+        <div class="niche-card">
+          <div class="niche-name">Caf&eacute; &amp; food business</div>
+          <p class="niche-line">Pre-orders, table booking, daily specials, and your story &mdash; without the monthly template tax.</p>
+          <a class="niche-link more" href="for-your-business/cafe-food.html">Caf&eacute; &amp; food &rarr;</a>
+        </div>
+        <div class="niche-card">
+          <div class="niche-name">Salon &amp; beauty</div>
+          <p class="niche-line">Appointment booking, service menu, and a site that looks as good as your work.</p>
+          <a class="niche-link more" href="for-your-business/salon-beauty.html">Salon &amp; beauty &rarr;</a>
+        </div>
+        <div class="niche-card">
+          <div class="niche-name">Trades &amp; services</div>
+          <p class="niche-line">Quote requests, job booking, reviews, and a site that ranks locally.</p>
+          <a class="niche-link more" href="for-your-business/trades-services.html">Trades &amp; services &rarr;</a>
+        </div>
+        <div class="niche-card">
+          <div class="niche-name">Tutors &amp; coaches</div>
+          <p class="niche-line">Session booking, course pages, and a site that sells your expertise 24/7.</p>
+          <a class="niche-link more" href="for-your-business/tutors-coaches.html">Tutors &amp; coaches &rarr;</a>
+        </div>
+        <div class="niche-card">
+          <div class="niche-name">Small retailers</div>
+          <p class="niche-line">Product listings, online ordering, and a shop that works on every device.</p>
+          <a class="niche-link more" href="for-your-business/small-retailers.html">Small retailers &rarr;</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section" aria-label="Results and proof">
+  <section class="section" aria-label="Proof — MealPrep.exe">
     <div class="sec-label">Proof</div>
     <div class="sec-body">
-      <h2>Results, across three different operations</h2>
-      <p class="lede">The same method, applied to three different industries. Full breakdowns (stack, trade-offs, and what the client runs today) are on the Projects page.</p>
-      <div class="case-study">
-        <span class="case-label">// case study — Accident Claims Intelligent Automator</span>
-        <div class="cs-cols">
-          <div>
-            <h3>Problem</h3>
-            <p>A claims-management firm was losing the &ldquo;golden hour&rdquo;. Accident reports arrived as unstructured text, and by the time a person read and re-keyed each one, a competing insurer had already reached the claimant.</p>
-          </div>
-          <div>
-            <h3>Architecture</h3>
-            <p>A 24/7 automation reads every new report, runs liability triage against the firm&rsquo;s criteria, and drafts the right first response for non-fault, at-fault, and third-party claimants. Registration numbers, accident notes, and contact details then sync into Zoho CRM automatically.</p>
-          </div>
-          <div>
-            <h3>Trade-off</h3>
-            <p>Anything with write access is model-drafted but routed through human review before it is sent. The guardrail costs a few minutes but keeps a person accountable for every message that leaves the firm.</p>
-          </div>
-          <div>
-            <h3>Outcome</h3>
-            <p>Reports are triaged in seconds rather than hours, the team works only the files that pass triage, and every record lands in the CRM complete — no manual re-keying.</p>
-          </div>
-        </div>
+      <h2>What it looks like when it&rsquo;s running.</h2>
+      <p class="lede">MealPrep.exe &mdash; a solo meal-prep cook in the UK. Menu planning, online ordering, batch counts, shopping lists, and delivery routing. One monthly subscription, all in.</p>
+      <div class="proof-screenshots">
+        <figure class="proof-fig">
+          <img src="build/assets/screenshots/mealprep/05.png" alt="MealPrep.exe weekly planner — schedule the week's meals and publish when ready" width="1200" height="900" loading="lazy">
+          <figcaption>Weekly planner &mdash; schedule the menu, publish when ready</figcaption>
+        </figure>
+        <figure class="proof-fig">
+          <img src="build/assets/screenshots/mealprep/07.png" alt="MealPrep.exe orders management — client orders arrive and are tracked here" width="1200" height="900" loading="lazy">
+          <figcaption>Orders &mdash; clients book; orders arrive here automatically</figcaption>
+        </figure>
+        <figure class="proof-fig">
+          <img src="build/assets/screenshots/mealprep/04.png" alt="MealPrep.exe saved meals — the menu with live cost and margin per meal" width="1200" height="900" loading="lazy">
+          <figcaption>Meals &mdash; build the menu with live cost and margin</figcaption>
+        </figure>
+        <figure class="proof-fig">
+          <img src="build/assets/screenshots/mealprep/11.png" alt="MealPrep.exe shareable shopping list — aggregated ingredients grouped by category" width="1200" height="900" loading="lazy">
+          <figcaption>Shopping list &mdash; aggregated ingredients, ready to tick off</figcaption>
+        </figure>
       </div>
-      <div class="proof-list">
-        <div class="proof-row">
-          <span class="proof-tag">Food operations</span>
-          <div>
-            <h3>MealPrep.exe</h3>
-            <p>Replaced spreadsheets, WhatsApp, and notebooks with one local-first app: menus, online ordering, batch counts, shopping lists, and delivery routes. <a class="more" href="project-mealprep.html">Read the case study →</a></p>
-          </div>
-        </div>
-        <div class="proof-row">
-          <span class="proof-tag">Contact centre</span>
-          <div>
-            <h3>Connex-One Data Bridge</h3>
-            <p>Watches the dialler inbox 24/7 and writes clean call, campaign, and agent data into one dashboard, reclaiming the 30–60 minutes supervisors lost each morning. <a class="more" href="project-connex-one-data-bridge.html">Read the case study →</a></p>
-          </div>
-        </div>
-      </div>
-      <p style="margin-top:16px;"><a class="more" href="projects.html">See all five project breakdowns →</a></p>
+      <p class="proof-cs-link"><a class="more" href="project-mealprep.html">Read the full MealPrep.exe case study &rarr;</a></p>
     </div>
   </section>
 
-  <section class="section" aria-label="Is this a fit">
-    <div class="sec-label">Fit</div>
+  <section class="section" aria-label="Bespoke development">
+    <div class="sec-label">Bespoke</div>
     <div class="sec-body">
-      <h2>Who Aremu is built for</h2>
-      <p class="lede">If you want a churning dev shop with junior account managers, that's not us. If you want one senior builder who owns the architecture from end to end, let's talk.</p>
-      <div class="fit-grid">
-        <div class="fit-col fit-for">
-          <h3>Built for</h3>
-          <ul>
-            <li>Owners who want manual busywork turned into systems that run themselves.</li>
-            <li>Operations where spreadsheets and templates have stopped being enough.</li>
-            <li>Buyers who want one accountable person, not a hand-off chain.</li>
-          </ul>
-        </div>
-        <div class="fit-col fit-not">
-          <h3>Not a fit</h3>
-          <ul>
-            <li>A cheap template, fast. If that honestly covers it, that's the recommendation.</li>
-            <li>A 24/7 managed-service desk: work is handed over, not round-the-clock.</li>
-            <li>A full product squad: there's a ceiling to one builder.</li>
-          </ul>
-        </div>
-      </div>
-      <p style="margin-top:20px;"><a class="btn btn-primary" href="contact.html">Book a free fit call</a></p>
+      <p class="bespoke-note">Need something beyond a subscription site &mdash; a custom CRM, an internal tool, an application that runs your whole operation? <a href="contact.html">Book a proper sit-down.</a> Aremu Consulting has shipped full-scale bespoke application development for clients including Cultivate and Resolve BDM&nbsp;CRM.</p>
     </div>
   </section>
-</main><footer class="site-footer">
+</main>
+<footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col footer-about">
       <p class="footer-brand">Aremu Consulting Ltd</p>
