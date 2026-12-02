@@ -2,8 +2,8 @@
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-text">
-        <h1>Start here &mdash; tell me about your business.</h1>
-        <p class="lede">The first month is free. That&rsquo;s when we build it. No setup fee, no contract, nothing to pay until it&rsquo;s live and you&rsquo;re happy with it. Start with a free 30-minute conversation.</p>
+        <h1>Start here &mdash; tell us about your business.</h1>
+        <p class="lede">The first month is free &mdash; that&rsquo;s the build month, starting from when we agree scope and begin. No setup fee, no contract. Monthly payments follow once it&rsquo;s live. Cancel any time. Start with a free 30-minute conversation.</p>
       </div>
       <div class="hero-actions" style="margin-top:22px;">
         <a class="btn btn-primary" href="#intake">Start the conversation</a>
@@ -24,8 +24,8 @@
   <section class="section" id="intake" aria-label="Project intake form">
     <div class="sec-label">Get in touch</div>
     <div class="sec-body">
-      <h2>Tell me about your business</h2>
-      <p class="lede">Fill in the form below and I&rsquo;ll come back to you within one working day. We&rsquo;ll arrange a free 30-minute call, talk through what your business does and what you&rsquo;d need, and I&rsquo;ll describe what that would look like &mdash; before anything is built or any money changes hands.</p>
+      <h2>Tell us about your business</h2>
+      <p class="lede">Fill in the form below and we&rsquo;ll come back to you within one working day. We&rsquo;ll arrange a free 30-minute call, talk through what your business does and what you&rsquo;d need, and describe what that would look like &mdash; before anything is built or any money changes hands.</p>
       <form id="intake-form" class="form-sheet form-grid" action="https://formsubmit.co/andrew@aremuconsulting.com" method="POST" novalidate>
         <input type="hidden" name="_subject" value="New inquiry: Aremu Consulting Website">
         <input type="hidden" name="_template" value="table">
@@ -40,7 +40,7 @@
         <div class="form-field">
           <label for="f-email">Email address</label>
           <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-hint">
-          <span class="hint" id="f-email-hint">I&rsquo;ll reply here within one working day.</span>
+          <span class="hint" id="f-email-hint">We&rsquo;ll reply here within one working day.</span>
           <span class="error" id="f-email-error" hidden></span>
         </div>
         <div class="form-field">
@@ -72,7 +72,7 @@
           <span class="error" id="f-brief-error" hidden></span>
         </div>
         <div class="form-field full">
-          <label for="f-source">How did you find me? <span class="hint">(optional)</span></label>
+          <label for="f-source">How did you find us? <span class="hint">(optional)</span></label>
           <input id="f-source" name="source" type="text">
         </div>
         <div class="form-field full">
@@ -83,7 +83,7 @@
           <span class="error" id="f-consent-error" hidden></span>
         </div>
         <div class="form-field full form-actions">
-          <button class="btn btn-primary" type="submit">Send &mdash; I&rsquo;ll reply within one working day</button>
+          <button class="btn btn-primary" type="submit">Send &mdash; we&rsquo;ll reply within one working day</button>
           <div role="status" id="form-status" aria-live="polite"></div>
         </div>
       </form>
@@ -95,10 +95,10 @@
     <div class="sec-body">
       <h2>What happens after you send the form</h2>
       <ol class="steps">
-        <li><p><strong>I read it and reply.</strong> Within one working day. If it sounds like a fit, I&rsquo;ll suggest a time to talk.</p></li>
-        <li><p><strong>We have a free 30-minute call.</strong> I&rsquo;ll ask about your business and what you need. No selling, no jargon, no obligation.</p></li>
-        <li><p><strong>I describe what you&rsquo;d get.</strong> After the call, I&rsquo;ll send a plain-English description of the website and what it would include, and what it would cost each month.</p></li>
-        <li><p><strong>You decide.</strong> If you want to go ahead, we start building. First month is free &mdash; you don&rsquo;t pay until it&rsquo;s live and you&rsquo;re happy with it.</p></li>
+        <li><p><strong>We read it and reply.</strong> Within one working day. If it sounds like a fit, we&rsquo;ll suggest a time to talk.</p></li>
+        <li><p><strong>We have a free 30-minute call.</strong> We&rsquo;ll ask about your business and what you need. No selling, no jargon, no obligation.</p></li>
+        <li><p><strong>We describe what you&rsquo;d get.</strong> After the call, we&rsquo;ll send a plain-English description of the website and what it would include, and what it would cost each month.</p></li>
+        <li><p><strong>You decide.</strong> If you want to go ahead, we start building. The first month is free &mdash; that&rsquo;s the build month, from when scope is agreed. Monthly payments follow once it&rsquo;s live. Cancel any time.</p></li>
       </ol>
     </div>
   </section>
@@ -171,7 +171,7 @@
 
   if (window.location.search.indexOf("sent=true") !== -1) {
     status.setAttribute("role", "status");
-    status.textContent = "Sent. I’ll reply within one working day.";
+    status.textContent = "Sent. We’ll reply within one working day.";
   }
 
   fields.forEach(function (entry) {

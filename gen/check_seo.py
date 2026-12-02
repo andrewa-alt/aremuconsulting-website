@@ -90,10 +90,13 @@ def check():
         assert headings.count(1) == 1, name + ": h1 count"
         assert all(b <= a + 1 for a, b in zip([0] + headings, headings)), name + ": heading order"
         assert sum(t == "main" and a.get("id") == "main" for t, a in doc.tags) == 1, name + ": landmark"
+    # Pages built but intentionally excluded from the sitemap (no content yet, unlinked).
+    UNLISTED = {"blog.html"}
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")
     urls = [n.text for n in sitemap.findall(".//{*}loc")]
-    assert len(urls) == len(set(urls)) == len(pages)
-    assert set(urls) == {canonical_url(p) for p in pages}
+    sitemapped_pages = {p: v for p, v in pages.items() if p not in UNLISTED}
+    assert len(urls) == len(set(urls)) == len(sitemapped_pages)
+    assert set(urls) == {canonical_url(p) for p in sitemapped_pages}
     robots = RobotFileParser()
     robots.parse((ROOT / "robots.txt").read_text().splitlines())
     assert robots.site_maps() == [canonical_url("sitemap.xml")]

@@ -930,12 +930,6 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
 .bespoke-note a { color: var(--accent); }
 
 </style>
-<!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://analytics.aremuconsulting.com/js/pa-rKj7qu4-N16xbuTQ8kEWf.js"></script>
-<script>
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-  plausible.init()
-</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -964,7 +958,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
     <div class="hero-inner">
       <div class="hero-text">
         <h1>Full-scale app development for complex operations.</h1>
-        <p class="lede">When a subscription website isn&rsquo;t enough &mdash; when you need a custom CRM, an internal platform, a system that runs your whole operation. Bespoke builds, documented and handed over.</p>
+        <p class="lede">When a subscription website isn&rsquo;t enough &mdash; when you need a custom CRM, an internal platform, or a system that runs your whole operation. Bespoke builds, documented and handed over.</p>
       </div>
       <div class="hero-actions" style="margin-top:22px;">
         <a class="btn btn-primary" href="contact.html">Book a proper sit-down</a>
@@ -991,21 +985,141 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
     <div class="sec-label">Reference</div>
     <div class="sec-body">
       <h2>Resolve BDM CRM &mdash; a reference build.</h2>
-      <p class="lede">A full-stack field-sales and personal-injury intake CRM built for Resolve, a claims and PI firm. Multi-role, production-deployed, handling thousands of cases.</p>
-      <div class="case-study" style="margin-top:18px;">
-        <span class="case-label">// screenshot pending: Resolve BDM CRM &mdash; BDM day view</span>
-        <p style="color:var(--ink-soft); font-family:var(--font-mono); font-size:0.82rem; margin-top:8px;">Screenshot to be supplied by Andrew &mdash; docs archive not on this machine. See gate2 report for details.</p>
-      </div>
-      <div class="cs-cols" style="margin-top:20px;">
-        <div>
-          <h3 class="sec-label" style="color:var(--accent);">What it does</h3>
-          <p>Tracks partner relationships (physios, GPs, hospitals), call records, appointments, follow-ups, commitments, and relationship health for a network of BDMs across NSW. Simultaneously manages personal-injury case intake from first contact to signed legal retainer.</p>
+      <p class="lede">A full-stack field-sales and personal-injury intake CRM built for a 10&ndash;12 person NSW personal-injury firm. Two systems running in parallel: a BDM relationship network and a PI case pipeline.</p>
+
+      <div class="project-layout" style="padding-top:22px;">
+        <div class="project-main">
+          <div class="prose">
+            <p>Resolve BDM CRM manages two parallel concerns for a NSW personal-injury firm. Business Development Managers in the field need to track every clinic, GP practice, and hospital contact they look after &mdash; meetings, commitments, follow-up schedules, and the health of each referral relationship. At the same time, the firm&rsquo;s intake team needs to process personal-injury leads from first contact all the way through to a signed legal retainer and funded outcome. Both happen in one platform, under 13 named user roles.</p>
+
+            <h3>Territory &amp; network management</h3>
+            <p>Each BDM owns a territory of referral partner organisations &mdash; physiotherapy clinics, GP practices, hospitals, and accident management contacts. The platform shows their territory on an interactive Leaflet/Mapbox map, maintains a full directory of partner organisations filterable by type and BDM owner, and stores every contact, interaction, and commitment at the partner-detail level. A follow-up queue surfaces overdue visits and outstanding commitments so nothing falls through the cracks.</p>
+
+            <h3>Lead intake &amp; triage</h3>
+            <p>Incoming PI enquiries are captured through a structured intake form covering accident details, client PII, and referral source. An AI-powered note interpreter converts freetext accident descriptions &mdash; spoken or typed &mdash; into structured triage output, so phone notes don&rsquo;t require manual re-keying. Each lead then goes through a CTP viability assessment against NSW compulsory third-party criteria, and is assigned to one of 30 defined outcome codes (E01&ndash;E30) that govern downstream workflow.</p>
+
+            <h3>Case pipeline</h3>
+            <p>Qualified leads become cases on a stage-gated pipeline: intake &rarr; triage &rarr; treatment coordination &rarr; legal review &rarr; funded. The case board gives a live view of every active case by stage. At the treatment stage, the platform matches the client to the nearest suitable physiotherapy provider from the partner directory. A document checklist tracks required evidence with explicit not-applicable escapes to prevent false blockers. When a case is ready for legal, it enters the solicitor review queue and is routed to a named solicitor partner.</p>
+
+            <h3>Data ingestion &amp; integrations</h3>
+            <p>The firm receives leads from external accident management feeds (CrashClaim, All Claims) in spreadsheet format. A bulk import tool ingests these directly, mapping fields to the intake structure without manual data entry. An integration outbox tracks delivery status for outbound feeds, giving the operations team visibility of what has been sent and what is pending.</p>
+
+            <h3>Reporting &amp; leadership dashboard</h3>
+            <p>A command centre view gives leadership a real-time read across the full pipeline: stage counts, referral source attribution, BDM visit activity, and funding analytics. Territory-level BDM reports break down visits, commitments, and partner growth. Referral attribution traces each case back to its source &mdash; partner clinic, web, phone, or accident management feed. Funded case analytics are restricted to the named marketing owner by role.</p>
+
+            <h3>AI layer</h3>
+            <p>Three AI capabilities run across the platform via OpenRouter. <strong>My BDM Day</strong> generates a daily agenda for each BDM from their open follow-ups and upcoming meeting schedule, surfacing next-best actions each morning. The <strong>AI meeting brief generator</strong> produces a pre-visit context document from the partner&rsquo;s relationship history before each clinic call. The <strong>AI note interpreter</strong> converts unstructured notes &mdash; dictated or typed after a call &mdash; into structured fields (client, incident, outcome), removing manual transcription from the intake flow.</p>
+
+            <div class="cs-cols" style="margin-top:26px;">
+              <div>
+                <h3 style="font-family:var(--font-mono);font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);margin-bottom:6px;">What was built</h3>
+                <p>Next.js / React / TypeScript, Prisma 7 (PostgreSQL), NextAuth 5, TailwindCSS + shadcn/ui, Leaflet/Mapbox, OpenRouter (Claude), Inngest. Deployed to Vercel. 23 Prisma migrations, 12 manual data migrations, 13 named user roles.</p>
+              </div>
+              <div>
+                <h3 style="font-family:var(--font-mono);font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);margin-bottom:6px;">Test coverage</h3>
+                <p>Automated acceptance test suite covering intake, triage, case workflow, solicitor handoff, and integration outbox flows.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div>
-          <h3 class="sec-label" style="color:var(--accent);">What was built</h3>
-          <p>Next.js, TypeScript, Prisma, PostgreSQL, deployed to Vercel. 26 database migrations. AI-assisted note interpretation via OpenRouter. 31 UAT scenarios, 390 field-journey assertions. 13 named user roles.</p>
+
+        <aside class="project-gallery" aria-label="Project screenshots">
+          <h2 class="gallery-head">Screenshots</h2>
+          <figure class="gallery" aria-label="Screenshots">
+            <button type="button" class="gallery-frame" aria-label="Open full-size screenshot viewer" aria-haspopup="dialog">
+              <img src="build/assets/screenshots/resolve-bdm-crm/case-pipeline.png" alt="Case pipeline — active PI cases by stage" data-caption="Case pipeline — active PI cases by stage: intake, triage, treatment, legal review, funded" loading="eager">
+              <img src="build/assets/screenshots/resolve-bdm-crm/command-centre.png" alt="Command centre — pipeline KPIs and referral analytics" data-caption="Command centre — pipeline KPIs, referral source attribution, funding analytics" loading="lazy" hidden>
+              <img src="build/assets/screenshots/resolve-bdm-crm/my-bdm-day.png" alt="My BDM Day — AI-generated daily agenda" data-caption="My BDM Day — AI-generated daily agenda from open follow-ups and meeting schedule" loading="lazy" hidden>
+              <img src="build/assets/screenshots/resolve-bdm-crm/meeting-brief.png" alt="AI meeting brief — pre-visit context from relationship history" data-caption="AI meeting brief — auto-generated pre-visit context from relationship history" loading="lazy" hidden>
+              <span class="gallery-zoom" aria-hidden="true">&#8599; Enlarge</span>
+            </button>
+            <figcaption class="gallery-caption">Case pipeline — active PI cases by stage: intake, triage, treatment, legal review, funded</figcaption>
+            <div class="gallery-controls">
+              <button type="button" class="gallery-btn prev" aria-label="Previous screenshot">&#8592;</button>
+              <span class="gallery-counter" aria-live="polite">1 / 4</span>
+              <button type="button" class="gallery-btn next" aria-label="Next screenshot">&#8594;</button>
+            </div>
+          </figure>
+        </aside>
+      </div>
+
+      <div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-panel" role="document">
+          <div class="lightbox-top">
+            <span class="lightbox-status" aria-live="polite"></span>
+            <button type="button" class="lightbox-close" aria-label="Close viewer">Close &#x2715;</button>
+          </div>
+          <div class="lightbox-stage"><img class="lightbox-img" alt=""></div>
+          <div class="lightbox-nav">
+            <button type="button" class="gallery-btn lightbox-prev" aria-label="Previous screenshot">&#8592;</button>
+            <span class="lightbox-counter" aria-live="polite"></span>
+            <button type="button" class="gallery-btn lightbox-next" aria-label="Next screenshot">&#8594;</button>
+          </div>
         </div>
       </div>
+      <script>(function () {
+  var g = document.querySelector('.gallery');
+  if (!g || !document.querySelector('.lightbox')) return;
+  var frame = g.querySelector('.gallery-frame');
+  var imgs = Array.prototype.slice.call(frame.querySelectorAll('img'));
+  var cap = g.querySelector('.gallery-caption');
+  var counter = g.querySelector('.gallery-counter');
+  var prev = g.querySelector('.gallery-btn.prev');
+  var next = g.querySelector('.gallery-btn.next');
+  var n = imgs.length, i = 0;
+  var lb = document.querySelector('.lightbox');
+  var lbImg = lb.querySelector('.lightbox-img');
+  var lbStatus = lb.querySelector('.lightbox-status');
+  var lbCounter = lb.querySelector('.lightbox-counter');
+  var lbPrev = lb.querySelector('.lightbox-prev');
+  var lbNext = lb.querySelector('.lightbox-next');
+  var lbClose = lb.querySelector('.lightbox-close');
+  var backdrop = lb.querySelector('.lightbox-backdrop');
+  var lastFocus = null;
+  function render() {
+    imgs.forEach(function (img, k) { img.hidden = k !== i; });
+    if (cap) cap.textContent = imgs[i].dataset.caption || '';
+    if (counter) counter.textContent = (i + 1) + ' / ' + n;
+  }
+  function renderLightbox() {
+    lbImg.src = imgs[i].getAttribute('src');
+    lbImg.alt = imgs[i].getAttribute('alt') || '';
+    if (lbStatus) lbStatus.textContent = (i + 1) + ' / ' + n + ' · ' + (imgs[i].dataset.caption || '');
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + n;
+  }
+  function step(d) {
+    if (n <= 1) return;
+    i = (i + d + n) % n;
+    render();
+    if (!lb.hidden) renderLightbox();
+  }
+  function openLightbox() { renderLightbox(); lb.hidden = false; lastFocus = document.activeElement; if (lbClose) lbClose.focus(); document.body.style.overflow = 'hidden'; }
+  function closeLightbox() { lb.hidden = true; document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+  if (prev) prev.addEventListener('click', function () { step(-1); });
+  if (next) next.addEventListener('click', function () { step(1); });
+  if (frame) frame.addEventListener('click', openLightbox);
+  if (lbPrev) lbPrev.addEventListener('click', function () { step(-1); });
+  if (lbNext) lbNext.addEventListener('click', function () { step(1); });
+  if (lbClose) lbClose.addEventListener('click', closeLightbox);
+  if (backdrop) backdrop.addEventListener('click', closeLightbox);
+  g.addEventListener('keydown', function (e) {
+    if (lb.hidden && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { step(e.key === 'ArrowLeft' ? -1 : 1); e.preventDefault(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Tab') {
+      var buttons = Array.prototype.slice.call(lb.querySelectorAll('button'));
+      var current = buttons.indexOf(document.activeElement);
+      var target = (current + (e.shiftKey ? -1 : 1) + buttons.length) % buttons.length;
+      buttons[target].focus();
+      e.preventDefault();
+    } else if (e.key === 'Escape') { closeLightbox(); }
+    else if (e.key === 'ArrowLeft') { step(-1); }
+    else if (e.key === 'ArrowRight') { step(1); }
+  });
+  render();
+})();</script>
     </div>
   </section>
 
@@ -1015,10 +1129,10 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
       <h2>How a bespoke project works.</h2>
       <p class="lede">The same method used on every project &mdash; just at a larger scale. See the full Approach page for the pipeline diagram and the detailed method.</p>
       <ol class="steps">
-        <li><p><strong>Discovery.</strong> A paid discovery session that produces a defined problem statement, proposed architecture, and a scope and milestone sketch. Everything in writing before anything is built.</p></li>
+        <li><p><strong>Discovery.</strong> A separately-billed discovery and audit that produces a defined problem statement, proposed architecture, and a scope and milestone sketch. The discovery fee is credited back against the build. Everything in writing before anything is built.</p></li>
         <li><p><strong>Scope.</strong> Deliverables frozen in writing. Changes are priced before they are made. Milestones gate the build.</p></li>
         <li><p><strong>Build.</strong> Milestone-by-milestone. You review and approve each stage.</p></li>
-        <li><p><strong>Handover.</strong> Code, docs, tests, and a walkthrough session. Everything you need to run it without me.</p></li>
+        <li><p><strong>Handover.</strong> Code, docs, tests, and a walkthrough session. Everything you need to run it without us.</p></li>
       </ol>
       <p style="margin-top:20px;"><a class="more" href="approach.html">See the full method and pipeline diagram &rarr;</a></p>
       <div style="margin-top:28px;">
@@ -1048,7 +1162,6 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
         <li><a href="niches.html">For your business</a></li>
         <li><a href="projects.html">Case studies</a></li>
         <li><a href="bespoke.html">Bespoke</a></li>
-        <li><a href="blog.html">Field notes</a></li>
         <li><a href="contact.html">Start here</a></li>
       </ul>
     </nav>

@@ -8,6 +8,11 @@
       "statusCode": 308
     },
     {
+      "source": "/services.html",
+      "destination": "/bespoke",
+      "statusCode": 308
+    },
+    {
       "source": "/blog/:slug((?!\\.html$).*)",
       "destination": "/blog-:slug",
       "statusCode": 308
