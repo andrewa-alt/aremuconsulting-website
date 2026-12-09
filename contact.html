@@ -1,7 +1,8 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("js");</script>
 <title>Start a Conversation | Aremu Consulting</title>
@@ -935,7 +936,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Aremu Consulting: home">
+    <a class="brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><img src="build/assets/logo.png" alt="" width="34" height="34" decoding="async"></span>
       <span class="brand-text">
         <span class="brand-name">Aremu Consulting</span>
@@ -959,8 +960,8 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
         <h1>Start here &mdash; tell us about your business.</h1>
         <p class="lede">The first month is free &mdash; that&rsquo;s the build month, starting from when we agree scope and begin. No setup fee, no contract. Monthly payments follow once it&rsquo;s live. Cancel any time. Start with a free 30-minute conversation.</p>
       </div>
-      <div class="hero-actions" style="margin-top:22px;">
-        <a class="btn btn-primary" href="#intake">Start the conversation</a>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="contact.html#intake">Start the conversation</a>
       </div>
     </div>
   </section>
@@ -1030,9 +1031,9 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
           <input id="f-source" name="source" type="text">
         </div>
         <div class="form-field full">
-          <div style="display:flex; gap:12px; align-items:flex-start;">
-            <input type="checkbox" id="f-consent" name="consent" required aria-describedby="f-consent-error" style="width:24px; height:24px; flex:none; margin:2px 0 0; accent-color:var(--accent);">
-            <label for="f-consent" style="font-family:var(--font-body); font-size:0.92rem; cursor:pointer;">I consent to Aremu Consulting Ltd processing the personal data I&rsquo;ve provided to respond to this inquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</label>
+          <div class="consent-row">
+            <input type="checkbox" id="f-consent" name="consent" required aria-describedby="f-consent-error" class="consent-check">
+            <label for="f-consent" class="consent-label">I consent to Aremu Consulting Ltd processing the personal data I&rsquo;ve provided to respond to this inquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</label>
           </div>
           <span class="error" id="f-consent-error" hidden></span>
         </div>
