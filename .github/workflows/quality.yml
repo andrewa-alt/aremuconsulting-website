@@ -1,0 +1,61 @@
+name: Quality gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            quality-gates/package-lock.json
+            quality-gates/playwright/package-lock.json
+
+      - name: Install quality-gate dependencies
+        working-directory: quality-gates
+        run: npm ci --ignore-scripts
+
+      - name: Install Playwright project dependencies
+        working-directory: quality-gates/playwright
+        run: npm ci --ignore-scripts
+
+      - name: Install project-local Chromium
+        working-directory: quality-gates/playwright
+        env:
+          PLAYWRIGHT_BROWSERS_PATH: "0"
+        run: npx playwright install --with-deps chromium
+
+      - name: Install pinned lychee binary
+        working-directory: quality-gates
+        run: ./scripts/bootstrap-lychee.sh
+
+      - name: Run quality gates
+        working-directory: quality-gates
+        env:
+          # Site root is the checkout root (HTML files are committed directly)
+          SITE_DIR: ${{ github.workspace }}
+          OUTPUT_DIR: ${{ github.workspace }}/quality-gate-reports
+          # Validate only root-level HTML; parts/ contains source templates
+          HTML_SCOPE: root
+        run: ./run-quality-gates.sh
+
+      - name: Upload gate reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-gate-reports
+          path: quality-gate-reports

@@ -1,0 +1,17 @@
+{
+  "name": "website-quality-gates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "gate": "./run-quality-gates.sh",
+    "playwright": "playwright test -c playwright/playwright.config.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1",
+    "@playwright/test": "1.65.2",
+    "html-validate": "11.27.0"
+  }
+}

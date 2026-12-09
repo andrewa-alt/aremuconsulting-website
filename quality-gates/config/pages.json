@@ -1,0 +1,16 @@
+{
+  "pages": [
+    {
+      "template": "home",
+      "path": "/"
+    },
+    {
+      "template": "how-it-works",
+      "path": "/how-it-works.html"
+    },
+    {
+      "template": "contact",
+      "path": "/contact.html"
+    }
+  ]
+}
