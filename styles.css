@@ -901,3 +901,15 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
   line-height: 1.65;
 }
 .bespoke-note a { color: var(--accent); }
+
+/* ---- Utility classes (extracted from inline styles) ---- */
+.hero-actions { margin-top: 22px; }
+.mt-14 { margin-top: 14px; }
+.mt-20 { margin-top: 20px; }
+.mt-26 { margin-top: 26px; }
+.mt-28 { margin-top: 28px; }
+.pt-22 { padding-top: 22px; }
+/* Contact form consent row */
+.consent-row { display: flex; gap: 12px; align-items: flex-start; }
+.consent-check { width: 24px; height: 24px; flex: none; margin: 2px 0 0; accent-color: var(--accent); }
+.consent-label { font-family: var(--font-body); font-size: 0.92rem; cursor: pointer; }

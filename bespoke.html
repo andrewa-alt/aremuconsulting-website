@@ -1,7 +1,8 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add("js");</script>
 <title>Full-Scale App Development | Aremu Consulting</title>
@@ -935,7 +936,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Aremu Consulting: home">
+    <a class="brand" href="index.html" aria-label="Aremu Consulting">
       <span class="brand-mark" aria-hidden="true"><img src="build/assets/logo.png" alt="" width="34" height="34" decoding="async"></span>
       <span class="brand-text">
         <span class="brand-name">Aremu Consulting</span>
@@ -959,7 +960,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
         <h1>Full-scale app development for complex operations.</h1>
         <p class="lede">When a subscription website isn&rsquo;t enough &mdash; when you need a custom CRM, an internal platform, or a system that runs your whole operation. Bespoke builds, documented and handed over.</p>
       </div>
-      <div class="hero-actions" style="margin-top:22px;">
+      <div class="hero-actions">
         <a class="btn btn-primary" href="contact.html">Book a proper sit-down</a>
       </div>
     </div>
@@ -971,7 +972,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
       <h2>When a website subscription isn&rsquo;t the right answer.</h2>
       <p class="lede">The subscription model works well for most small businesses. But some operations are more complex than that &mdash; they need something purpose-built for the way the business actually runs.</p>
       <p>Bespoke builds at Aremu Consulting are full-scope, fixed-milestone projects. The same approach as the subscription platform &mdash; a named method, everything in writing, nothing built until scope is agreed &mdash; applied to custom application development.</p>
-      <ul class="risk-list" style="margin-top:18px;">
+      <ul class="risk-list">
         <li><strong>Custom web applications:</strong> built for your specific workflow, your data, your team.</li>
         <li><strong>CRM and operations systems:</strong> track partners, clients, jobs, cases, referrals &mdash; whatever the spreadsheet can&rsquo;t handle.</li>
         <li><strong>Automation and AI:</strong> connect your tools, automate your intake, process documents, build an agent that handles the overnight work.</li>
@@ -986,7 +987,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
       <h2>Resolve BDM CRM &mdash; a reference build.</h2>
       <p class="lede">A full-stack field-sales and personal-injury intake CRM built for a 10&ndash;12 person NSW personal-injury firm. Two systems running in parallel: a BDM relationship network and a PI case pipeline.</p>
 
-      <div class="project-layout" style="padding-top:22px;">
+      <div class="project-layout pt-22">
         <div class="project-main">
           <div class="prose">
             <p>Resolve BDM CRM manages two parallel concerns for a NSW personal-injury firm. Business Development Managers in the field need to track every clinic, GP practice, and hospital contact they look after &mdash; meetings, commitments, follow-up schedules, and the health of each referral relationship. At the same time, the firm&rsquo;s intake team needs to process personal-injury leads from first contact all the way through to a signed legal retainer and funded outcome. Both happen in one platform, under 13 named user roles.</p>
@@ -1009,13 +1010,13 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
             <h3>AI layer</h3>
             <p>Three AI capabilities run across the platform via OpenRouter. <strong>My BDM Day</strong> generates a daily agenda for each BDM from their open follow-ups and upcoming meeting schedule, surfacing next-best actions each morning. The <strong>AI meeting brief generator</strong> produces a pre-visit context document from the partner&rsquo;s relationship history before each clinic call. The <strong>AI note interpreter</strong> converts unstructured notes &mdash; dictated or typed after a call &mdash; into structured fields (client, incident, outcome), removing manual transcription from the intake flow.</p>
 
-            <div class="cs-cols" style="margin-top:26px;">
+            <div class="cs-cols mt-26">
               <div>
-                <h3 style="font-family:var(--font-mono);font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);margin-bottom:6px;">What was built</h3>
+                <h3>What was built</h3>
                 <p>Next.js / React / TypeScript, Prisma 7 (PostgreSQL), NextAuth 5, TailwindCSS + shadcn/ui, Leaflet/Mapbox, OpenRouter (Claude), Inngest. Deployed to Vercel. 23 Prisma migrations, 12 manual data migrations, 13 named user roles.</p>
               </div>
               <div>
-                <h3 style="font-family:var(--font-mono);font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);margin-bottom:6px;">Test coverage</h3>
+                <h3>Test coverage</h3>
                 <p>Automated acceptance test suite covering intake, triage, case workflow, solicitor handoff, and integration outbox flows.</p>
               </div>
             </div>
@@ -1032,12 +1033,12 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
               <img src="build/assets/screenshots/resolve-bdm-crm/meeting-brief.png" alt="AI meeting brief — pre-visit context from relationship history" data-caption="AI meeting brief — auto-generated pre-visit context from relationship history" loading="lazy" hidden>
               <span class="gallery-zoom" aria-hidden="true">&#8599; Enlarge</span>
             </button>
-            <figcaption class="gallery-caption">Case pipeline — active PI cases by stage: intake, triage, treatment, legal review, funded</figcaption>
             <div class="gallery-controls">
               <button type="button" class="gallery-btn prev" aria-label="Previous screenshot">&#8592;</button>
               <span class="gallery-counter" aria-live="polite">1 / 4</span>
               <button type="button" class="gallery-btn next" aria-label="Next screenshot">&#8594;</button>
             </div>
+            <figcaption class="gallery-caption">Case pipeline — active PI cases by stage: intake, triage, treatment, legal review, funded</figcaption>
           </figure>
         </aside>
       </div>
@@ -1049,7 +1050,7 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
             <span class="lightbox-status" aria-live="polite"></span>
             <button type="button" class="lightbox-close" aria-label="Close viewer">Close &#x2715;</button>
           </div>
-          <div class="lightbox-stage"><img class="lightbox-img" alt=""></div>
+          <div class="lightbox-stage"><img class="lightbox-img" src="" alt=""></div>
           <div class="lightbox-nav">
             <button type="button" class="gallery-btn lightbox-prev" aria-label="Previous screenshot">&#8592;</button>
             <span class="lightbox-counter" aria-live="polite"></span>
@@ -1133,8 +1134,8 @@ html.js .js-reveal g.sheet:nth-of-type(4) { transition-delay: 2400ms; }
         <li><p><strong>Build.</strong> Milestone-by-milestone. You review and approve each stage.</p></li>
         <li><p><strong>Handover.</strong> Code, docs, tests, and a walkthrough session. Everything you need to run it without us.</p></li>
       </ol>
-      <p style="margin-top:20px;"><a class="more" href="approach.html">See the full method and pipeline diagram &rarr;</a></p>
-      <div style="margin-top:28px;">
+      <p class="mt-20"><a class="more" href="approach.html">See the full method and pipeline diagram &rarr;</a></p>
+      <div class="mt-28">
         <a class="btn btn-primary" href="contact.html">Book a proper sit-down</a>
       </div>
     </div>
